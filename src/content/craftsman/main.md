@@ -1,6 +1,6 @@
 ---
 name: Renato San Martin
-tagline: "Backend engineer and tech lead — 15+ years building services in Go, Java, and whatever the problem actually needs."
+tagline: "Backend engineer and tech lead with 15+ years of building services in Go and Java."
 avatarUrl: "https://github.com/donreno.png"
 links:
   - label: GitHub
@@ -9,8 +9,8 @@ links:
     url: "https://www.linkedin.com/in/renato-sanmartin/"
 ---
 
-I've spent fifteen-plus years at the bench — most of it on backend systems, APIs, and the distributed pieces that hold real products together. The work has happened in different shops along the way, but the trade is the same: take a vague problem, beat it into a service, ship it, and make it stop breaking at three in the morning.
+I've worked as a software engineer for more than fifteen years, mostly on backend systems, APIs and distributed services. The companies changed along the way, but the job stayed the same. I take a vague problem, turn it into a service, ship it, and keep it from paging anyone at three in the morning.
 
-These days the work I'm most proud of is the unglamorous part of the craft — mentoring, post-mortems, the patient business of turning incidents into systems that don't repeat them. I work mostly in Go and Java/Spring Boot, with a long tail of Kafka, Kubernetes, gRPC, Node, and whatever the problem actually needs.
+The work I'm proudest of now is mentoring and running post-mortems that turn each incident into a fix that keeps it from coming back. Day to day I write Go and Java with Spring Boot, plus Kafka, Kubernetes, gRPC and Node when the problem needs them.
 
-thegoblinforge is where the after-hours work lives — the prototypes, the half-products, the things I'm still hammering on. The tools at this bench skew a little newer than the day job: Astro, React, and Express on the surface; LangChain and PydanticAI for the AI plumbing; and plenty of work done shoulder-to-shoulder with coding AI assistants.
+thegoblinforge holds the work I do in my own time. It uses newer tools than my day job: TypeScript, React and TanStack Start on Cloudflare Workers, and Claude Code for much of the coding. goblin-stack is the plugin I use to keep that last part cheap.
