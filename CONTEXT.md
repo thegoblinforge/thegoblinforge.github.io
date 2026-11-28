@@ -22,7 +22,7 @@ A craftsman makes [[craft|crafts]]; the metaphor stays internally consistent.
 
 A piece of work produced in [[the-goblin-forge]]. The canonical noun for what other sites would call a "project." Used consistently in URLs (`/crafts/<slug>`), content collection names, section headings, and copy ("a craft of thegoblinforge", "View craft →").
 
-- `app.puduchat.ai` is the first craft.
+- `app.puduchat.ai` is the first craft. `goblin-stack` (a Claude Code plugin) is the second.
 - Crafts belong to the workshop, not to the craftsman — framing is "thegoblinforge's crafts," not "Renato's projects."
 
 #### Craft lifecycle

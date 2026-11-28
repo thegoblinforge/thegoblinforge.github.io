@@ -1,13 +1,13 @@
 ---
 title: Puduchat
-summary: "An AI chatbot for small and medium businesses — answers customers 24/7 across web and WhatsApp from a single dashboard, trained on the business's own information instead of generic responses."
+summary: "An AI chatbot for small businesses and for agencies that run chatbots on many client sites. It answers from each site's pages and documents and hands off to a person."
 liveUrl: "https://puduchat.ai"
 status: wip
 tags:
   - ai
   - chat
   - saas
-  - whatsapp
+  - cloudflare
 logo: "/crafts/puduchat.svg"
 startedAt: 2025-01-01
 featured: true
@@ -15,12 +15,35 @@ featured: true
 
 ## What it is
 
-Puduchat is an AI customer-service chatbot aimed at small and medium businesses — the ones losing sales because nobody answered the message in time. It plugs into a website and WhatsApp through a single dashboard, and learns from the business's own materials so its answers sound like the business, not like a generic assistant.
+Puduchat is an AI chatbot that a business installs on its website with one line of code. It answers visitors in Spanish, using what the business's own site and documents say. It is for two kinds of customer:
 
-## Why I'm building it
+- Small and medium businesses that lose sales when nobody answers a message at 11 p.m.
+- Agencies and freelancers who build websites and want to add a chatbot to each client's site. The Partner plans give one account 15 or 40 chatbots, each with its own knowledge base.
 
-Plenty of small shops can't justify hiring around the clock to answer the same handful of questions over and over. The pitch is straightforward: stop losing leads at 11 p.m. without growing the headcount.
+## What it does today
+
+- **Learns from the site.** Puduchat crawls the business's pages, reads PDF, Word, text and Markdown files, and re-crawls the site every week. Owners can add key facts, such as hours or prices, that the bot must repeat exactly.
+- **Answers with retrieval.** Each answer comes from a hybrid search over vector embeddings and full-text search, followed by a reranker.
+- **Fills forms.** The bot finds the forms on the site. The owner approves which ones it may use, and the visitor confirms before the bot submits one.
+- **Hands off to a person.** When a visitor asks for a human, the bot takes their contact details and puts the request in the owner's inbox, with a daily email summary.
+- **Reports per chatbot.** The dashboard shows unique visits, new conversations, conversation start rate, action rate and message usage.
+- **Guided setup.** The owner pastes a URL, picks a name, colors, bubble position and tone (formal or casual), tests the bot, and copies the embed snippet.
+
+Planned next are actions on the site through WebMCP, a WordPress plugin, and a phone channel.
+
+## Stack
+
+Everything runs on Cloudflare in a single Worker.
+
+- **App.** TanStack Start (React 19) with Tailwind CSS 4, shadcn/ui, and TanStack Query, Table, Form and Charts.
+- **AI.** TanStack AI on Workers AI, routed through AI Gateway.
+- **Agent.** Cloudflare's Agents SDK, with one Durable Object per conversation. The widget talks to it over HTTP and server-sent events.
+- **Data.** D1 with Drizzle ORM and an FTS5 index, Vectorize for embeddings, and R2 for uploaded documents.
+- **Crawling.** Cloudflare Workflows and Browser Run, with `bge-m3` embeddings and the `bge-reranker-base` reranker.
+- **Widget.** A React app inside a Shadow DOM, built to a single script.
+- **Auth and email.** Clerk for owner accounts, Cloudflare Email Service for mail.
+- **Tooling.** Bun, Biome and Playwright.
 
 ## Status
 
-Work in progress, but live. The link above goes to the running site.
+The landing page is live with a waitlist. The widget, knowledge base, dashboard and handoff work. Billing is still in progress.
