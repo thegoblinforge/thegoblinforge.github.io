@@ -2,6 +2,7 @@
 title: DharmAlquimia
 summary: "Website for a holistic wellness and self-care space: massages, yoga, Reiki, sound healing, group experiences and natural wellness products."
 liveUrl: "https://dharmalquimia.com"
+logo: "/crafts/dharmalquimia.png"
 status: active
 tags:
   - astro
