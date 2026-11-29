@@ -11,28 +11,30 @@ const { name, tagline, avatarUrl, links } = craftsman.data;
 ---
 
 <Layout title="The Craftsman" description={tagline}>
-  <article class="mx-auto max-w-3xl px-6 py-12">
-    <header class="mb-8 flex flex-col items-start gap-6 sm:flex-row">
-      <img
-        src={avatarUrl}
-        alt={name}
-        class="ring-primary/60 h-28 w-28 rounded-full ring-2"
-      />
-      <div class="space-y-2">
-        <p class="text-base-content/60 text-sm tracking-wider uppercase">
-          The Craftsman
-        </p>
-        <h1 class="text-4xl font-bold tracking-tight">{name}</h1>
-        <p class="text-base-content/80 text-lg">{tagline}</p>
+  <article>
+    <header class="forge-banner">
+      <div
+        class="mx-auto flex max-w-3xl flex-col items-center gap-6 px-6 py-16 text-center"
+      >
+        <div class="avatar">
+          <div
+            class="ring-primary ring-offset-base-100 w-36 rounded-full shadow-[0_0_64px_-8px_var(--color-primary)] ring-2 ring-offset-4"
+          >
+            <img src={avatarUrl} alt={name} />
+          </div>
+        </div>
+        <div class="space-y-3">
+          <p class="eyebrow">The Craftsman</p>
+          <h1 class="text-4xl font-extrabold tracking-tight md:text-5xl">
+            {name}
+          </h1>
+          <p class="text-base-content/80 text-lg">{tagline}</p>
+        </div>
         {
           links.length > 0 && (
-            <div class="flex flex-wrap gap-2 pt-2">
+            <div class="flex flex-wrap justify-center gap-3">
               {links.map((link) => (
-                <a
-                  href={link.url}
-                  class="btn btn-outline btn-sm"
-                  rel="noopener"
-                >
+                <a href={link.url} class="btn btn-outline" rel="noopener">
                   {link.label} ↗
                 </a>
               ))}
@@ -42,10 +44,14 @@ const { name, tagline, avatarUrl, links } = craftsman.data;
       </div>
     </header>
 
-    <div
-      class="prose prose-invert prose-headings:tracking-tight prose-a:text-primary max-w-none"
-    >
-      <Content />
+    <div class="mx-auto max-w-3xl px-6 py-12">
+      <div class="card card-border bg-base-200 border-base-300">
+        <div class="card-body p-6 sm:p-10">
+          <div class="prose prose-lg max-w-none">
+            <Content />
+          </div>
+        </div>
+      </div>
     </div>
   </article>
 </Layout>

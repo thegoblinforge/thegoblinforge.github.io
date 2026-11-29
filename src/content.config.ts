@@ -13,6 +13,11 @@ const crafts = defineCollection({
     logo: z.string().optional(),
     startedAt: z.coerce.date(),
     featured: z.boolean().default(false),
+    accent: z.enum(["primary", "secondary", "accent"]).default("primary"),
+    highlights: z
+      .array(z.object({ value: z.string(), label: z.string() }))
+      .max(4)
+      .default([]),
   }),
 });
 

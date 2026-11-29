@@ -1,0 +1,33 @@
+---
+import type { Craft } from "../lib/craft";
+
+interface Props {
+  craft: Craft;
+  class?: string;
+}
+
+const { title, logo } = Astro.props.craft.data;
+const monogram = title
+  .split(/[\s-]+/)
+  .slice(0, 2)
+  .map((word) => word[0])
+  .join("");
+---
+
+<div
+  class:list={[
+    "bg-base-100 rounded-box grid shrink-0 place-items-center overflow-hidden border border-(--tone)/50 shadow-[0_0_48px_-8px_var(--tone)]",
+    Astro.props.class,
+  ]}
+  aria-hidden="true"
+>
+  {
+    logo ? (
+      <img src={logo} alt="" class="h-full w-full object-contain" />
+    ) : (
+      <span class="font-pixel text-[2.5em] leading-none text-(--tone) uppercase">
+        {monogram}
+      </span>
+    )
+  }
+</div>
