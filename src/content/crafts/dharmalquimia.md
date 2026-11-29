@@ -1,7 +1,7 @@
 ---
-title: Dhamral Alquimia
+title: Dharma Alquimia
 summary: "A website built with Astro and deployed on Cloudflare Pages."
-liveUrl: "https://dhamralquimia.com"
+liveUrl: "https://dharmalquimia.com"
 status: active
 tags:
   - astro
@@ -13,7 +13,7 @@ accent: accent
 
 ## What it is
 
-Dhamral Alquimia is a website at [dhamralquimia.com](https://dhamralquimia.com).
+Dharma Alquimia is a website at [dharmalquimia.com](https://dharmalquimia.com).
 
 ## Stack
 
