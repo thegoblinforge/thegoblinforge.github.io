@@ -1,19 +1,26 @@
 ---
-title: Dharma Alquimia
-summary: "A website built with Astro and deployed on Cloudflare Pages."
+title: DharmAlquimia
+summary: "Website for a holistic wellness and self-care space: massages, yoga, Reiki, sound healing, group experiences and natural wellness products."
 liveUrl: "https://dharmalquimia.com"
 status: active
 tags:
   - astro
   - cloudflare
   - website
+  - wellness
 startedAt: 2026-11-29
 accent: accent
 ---
 
 ## What it is
 
-Dharma Alquimia is a website at [dharmalquimia.com](https://dharmalquimia.com).
+DharmAlquimia is a holistic wellness and self-care space that promotes physical, mental and emotional well-being through natural and complementary therapies. Its philosophy centers on conscious self-care, balance, and reconnecting with the body and mind.
+
+The website shows:
+
+- **Services.** Therapeutic massages, yoga classes, Reiki, aromatherapy, reflexology and sound healing.
+- **Group experiences.** Wellness sessions for groups.
+- **Products.** A selection of natural wellness products.
 
 ## Stack
 
