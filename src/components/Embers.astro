@@ -1,0 +1,23 @@
+---
+const embers = Array.from({ length: 22 }, (_, i) => ({
+  left: (i * 47) % 100,
+  size: i % 3 === 0 ? 6 : 4,
+  drift: ((i % 5) - 2) * 18,
+  duration: 5 + (i % 5),
+  delay: (i * 0.7) % 6,
+}));
+---
+
+<div
+  class="pointer-events-none absolute inset-0 -z-1 motion-reduce:hidden"
+  aria-hidden="true"
+>
+  {
+    embers.map((ember) => (
+      <span
+        class="bg-primary absolute bottom-0 opacity-0"
+        style={`left: ${ember.left}%; width: ${ember.size}px; height: ${ember.size}px; --drift: ${ember.drift}px; animation: ember-rise ${ember.duration}s ${ember.delay}s linear infinite;`}
+      />
+    ))
+  }
+</div>

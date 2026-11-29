@@ -1,31 +1,50 @@
 ---
 const pathname = Astro.url.pathname.replace(/\/$/, "") || "/";
-const isHome = pathname === "/";
-const isCraftsman = pathname.startsWith("/craftsman");
+const links = [
+  {
+    href: "/",
+    label: "Crafts",
+    active: pathname === "/" || pathname.startsWith("/crafts/"),
+  },
+  {
+    href: "/craftsman",
+    label: "Craftsman",
+    active: pathname.startsWith("/craftsman"),
+  },
+];
 ---
 
-<header class="border-base-300 bg-base-200/60 border-b backdrop-blur">
-  <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-    <a href="/" class="group flex items-center gap-3">
+<header
+  class="border-base-300 bg-base-100/80 sticky top-0 z-20 border-b backdrop-blur-md"
+>
+  <div class="navbar mx-auto max-w-6xl gap-2 px-4 sm:px-6">
+    <a href="/" class="group flex flex-1 items-center gap-3">
       <img
-        src="/goblin_forge_small.png"
+        src="/goblin-mark.png"
         alt=""
-        class="ring-base-300 group-hover:ring-primary h-9 w-9 rounded-md object-cover ring-1 transition"
+        width="40"
+        height="40"
+        class="rounded-field border-base-300 group-hover:border-primary border transition"
       />
-      <span class="text-base-content font-semibold tracking-tight">
-        The Goblin Forge
+      <span class="font-pixel text-base leading-tight sm:text-xl">
+        The Goblin <span class="text-primary">Forge</span>
       </span>
     </a>
-    <nav class="flex items-center gap-2 text-sm">
-      <a href="/" class:list={["btn btn-ghost btn-sm", isHome && "btn-active"]}>
-        Crafts
-      </a>
-      <a
-        href="/craftsman"
-        class:list={["btn btn-ghost btn-sm", isCraftsman && "btn-active"]}
-      >
-        The Craftsman
-      </a>
+    <nav class="flex items-center gap-1">
+      {
+        links.map((link) => (
+          <a
+            href={link.href}
+            aria-current={link.active ? "page" : undefined}
+            class:list={[
+              "btn btn-ghost btn-sm",
+              link.active && "btn-active text-primary",
+            ]}
+          >
+            {link.label}
+          </a>
+        ))
+      }
     </nav>
   </div>
 </header>

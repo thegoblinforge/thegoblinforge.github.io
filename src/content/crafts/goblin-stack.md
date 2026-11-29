@@ -8,7 +8,16 @@ tags:
   - plugin
   - ai
   - developer-tools
+logo: "/crafts/goblin-stack.webp"
 startedAt: 2026-11-25
+accent: secondary
+highlights:
+  - value: "16KB"
+    label: "of skill text per feature task, down from 58KB"
+  - value: "$0.66"
+    label: "vs $0.86 for pstack, on three tasks on Sonnet"
+  - value: "~25%"
+    label: "faster than pstack in the same test"
 ---
 
 ## What it is

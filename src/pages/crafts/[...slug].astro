@@ -1,88 +1,173 @@
 ---
-import { getCollection, render } from "astro:content";
+import { render } from "astro:content";
 import Layout from "../../layouts/Layout.astro";
+import CraftEmblem from "../../components/CraftEmblem.astro";
+import StatusBadge from "../../components/StatusBadge.astro";
+import { formatMonth, getCrafts, toneStyle } from "../../lib/craft";
 
 export async function getStaticPaths() {
-  const crafts = await getCollection("crafts");
-  return crafts.map((craft) => ({
+  const crafts = await getCrafts();
+  return crafts.map((craft, i) => ({
     params: { slug: craft.id },
-    props: { craft },
+    props: {
+      craft,
+      next: crafts.length > 1 ? crafts[(i + 1) % crafts.length] : undefined,
+    },
   }));
 }
 
-const { craft } = Astro.props;
-const { Content } = await render(craft);
-const { title, summary, liveUrl, repoUrl, status, tags, logo, startedAt } =
-  craft.data;
-
-const statusLabel: Record<typeof status, string> = {
-  active: "Active",
-  wip: "Work in progress",
-  archived: "Archived",
-};
-const dateLabel = new Intl.DateTimeFormat("en-US", {
-  year: "numeric",
-  month: "long",
-}).format(startedAt);
+const { craft, next } = Astro.props;
+const { Content, headings } = await render(craft);
+const sections = headings.filter((heading) => heading.depth === 2);
+const {
+  title,
+  summary,
+  liveUrl,
+  repoUrl,
+  status,
+  tags,
+  highlights,
+  startedAt,
+} = craft.data;
 ---
 
 <Layout title={title} description={summary}>
-  <article class="mx-auto max-w-4xl px-6 py-12">
-    <nav class="mb-6 text-sm">
-      <a href="/" class="link link-hover text-base-content/70">← All crafts</a>
-    </nav>
-
-    <header class="mb-8 flex flex-col items-start gap-6 sm:flex-row">
-      {
-        logo && (
-          <div class="bg-base-200 ring-base-300 grid h-28 w-28 shrink-0 place-items-center overflow-hidden rounded-xl ring-1">
-            <img
-              src={logo}
-              alt={`${title} logo`}
-              class="h-full w-full object-contain p-2"
-            />
+  <article style={toneStyle(craft)}>
+    <header class="forge-banner">
+      <div class="mx-auto max-w-6xl px-6 pt-6 pb-12">
+        <nav class="breadcrumbs text-base-content/60 mb-8 text-sm">
+          <ul>
+            <li><a href="/#crafts">Crafts</a></li>
+            <li aria-current="page">{title}</li>
+          </ul>
+        </nav>
+        <div
+          class="flex flex-col items-start gap-8 md:flex-row md:items-center"
+        >
+          <CraftEmblem
+            craft={craft}
+            class="h-40 w-40 md:h-64 md:w-64 md:text-2xl"
+          />
+          <div class="flex-1 space-y-4">
+            <StatusBadge status={status} />
+            <h1
+              class="text-5xl font-extrabold tracking-tight break-words md:text-6xl"
+            >
+              {title}
+            </h1>
+            <p class="text-base-content/80 max-w-2xl text-lg leading-relaxed">
+              {summary}
+            </p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              {
+                liveUrl && (
+                  <a href={liveUrl} class="btn btn-primary" rel="noopener">
+                    Visit live ↗
+                  </a>
+                )
+              }
+              {
+                repoUrl && (
+                  <a
+                    href={repoUrl}
+                    class:list={[
+                      "btn",
+                      liveUrl ? "btn-outline" : "btn-primary",
+                    ]}
+                    rel="noopener"
+                  >
+                    View source ↗
+                  </a>
+                )
+              }
+            </div>
           </div>
-        )
-      }
-      <div class="flex-1 space-y-4">
-        <h1 class="text-4xl font-bold tracking-tight">{title}</h1>
-        <p class="text-base-content/80 text-lg">{summary}</p>
-        <div class="flex flex-wrap items-center gap-3 text-sm">
-          <span class="badge badge-outline">{statusLabel[status]}</span>
-          <span class="text-base-content/60">Started {dateLabel}</span>
-          {
-            tags.length > 0 && (
-              <div class="flex flex-wrap gap-1.5">
-                {tags.map((tag) => (
-                  <span class="badge badge-ghost badge-sm">{tag}</span>
-                ))}
-              </div>
-            )
-          }
-        </div>
-        <div class="flex flex-wrap gap-2 pt-1">
-          {
-            liveUrl && (
-              <a href={liveUrl} class="btn btn-primary btn-sm" rel="noopener">
-                Visit live ↗
-              </a>
-            )
-          }
-          {
-            repoUrl && (
-              <a href={repoUrl} class="btn btn-ghost btn-sm" rel="noopener">
-                Source ↗
-              </a>
-            )
-          }
         </div>
       </div>
     </header>
 
-    <div
-      class="prose prose-invert prose-headings:tracking-tight prose-a:text-primary max-w-none"
-    >
-      <Content />
+    <div class="mx-auto max-w-6xl px-6 py-12">
+      {
+        highlights.length > 0 && (
+          <dl class="stats stats-vertical sm:stats-horizontal bg-base-200 border-base-300 mb-12 w-full border">
+            {highlights.map(({ value, label }) => (
+              <div class="stat">
+                <dt class="stat-value text-4xl text-(--tone)">{value}</dt>
+                <dd class="stat-desc text-sm whitespace-normal">{label}</dd>
+              </div>
+            ))}
+          </dl>
+        )
+      }
+
+      <div class="grid grid-cols-1 gap-12 lg:grid-cols-[minmax(0,1fr)_17rem]">
+        <div class="prose max-w-none">
+          <Content />
+        </div>
+
+        <aside class="space-y-6 lg:sticky lg:top-24 lg:self-start">
+          <div class="card card-border bg-base-200 border-base-300">
+            <div class="card-body gap-4 p-5">
+              <div>
+                <h2 class="eyebrow">Started</h2>
+                <p>{formatMonth(startedAt)}</p>
+              </div>
+              {
+                tags.length > 0 && (
+                  <div>
+                    <h2 class="eyebrow mb-2">Tags</h2>
+                    <ul class="flex flex-wrap gap-1.5">
+                      {tags.map((tag) => (
+                        <li class="badge badge-outline badge-sm font-mono">
+                          {tag}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )
+              }
+            </div>
+          </div>
+          {
+            sections.length > 1 && (
+              <nav class="hidden lg:block">
+                <h2 class="eyebrow mb-1 px-3">On this page</h2>
+                <ul class="menu w-full p-0">
+                  {sections.map((section) => (
+                    <li>
+                      <a href={`#${section.slug}`}>{section.text}</a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )
+          }
+        </aside>
+      </div>
+
+      {
+        next && (
+          <a
+            href={`/crafts/${next.id}`}
+            style={toneStyle(next)}
+            class="card card-border bg-base-200 border-base-300 group mt-16 transition hover:border-(--tone)"
+          >
+            <div class="card-body flex-row items-center gap-5 p-5">
+              <CraftEmblem craft={next} class="h-16 w-16 text-xs" />
+              <div class="min-w-0 flex-1">
+                <p class="eyebrow">Next craft</p>
+                <p class="card-title">{next.data.title}</p>
+              </div>
+              <span
+                class="text-2xl text-(--tone) transition-transform group-hover:translate-x-1"
+                aria-hidden="true"
+              >
+                →
+              </span>
+            </div>
+          </a>
+        )
+      }
     </div>
   </article>
 </Layout>

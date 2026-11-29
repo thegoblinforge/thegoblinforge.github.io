@@ -1,5 +1,193 @@
 @import "tailwindcss";
 
+@plugin "@tailwindcss/typography";
+
 @plugin "daisyui" {
-  themes: forest --default;
+  themes: false;
+}
+
+@plugin "daisyui/theme" {
+  name: "forge";
+  default: true;
+  color-scheme: dark;
+
+  --color-base-100: oklch(16% 0.012 55);
+  --color-base-200: oklch(20.5% 0.016 55);
+  --color-base-300: oklch(29% 0.024 55);
+  --color-base-content: oklch(91% 0.02 80);
+  --color-primary: oklch(72% 0.175 48);
+  --color-primary-content: oklch(17% 0.04 48);
+  --color-secondary: oklch(77% 0.16 128);
+  --color-secondary-content: oklch(19% 0.05 128);
+  --color-accent: oklch(83% 0.13 82);
+  --color-accent-content: oklch(21% 0.04 82);
+  --color-neutral: oklch(26% 0.02 55);
+  --color-neutral-content: oklch(91% 0.02 80);
+  --color-info: oklch(75% 0.1 230);
+  --color-info-content: oklch(19% 0.03 230);
+  --color-success: oklch(75% 0.16 145);
+  --color-success-content: oklch(19% 0.05 145);
+  --color-warning: oklch(83% 0.15 80);
+  --color-warning-content: oklch(21% 0.05 80);
+  --color-error: oklch(65% 0.2 27);
+  --color-error-content: oklch(97% 0.01 27);
+
+  --radius-selector: 0.25rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 1;
+}
+
+@theme {
+  --font-sans:
+    "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: "Pixelify Sans Variable", ui-monospace, monospace;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@utility eyebrow {
+  font-family: var(--font-pixel);
+  font-size: var(--text-sm);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tone, var(--color-primary));
+}
+
+@utility forge-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: var(--border) solid var(--color-base-300);
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background:
+      radial-gradient(
+        ellipse 60% 90% at 85% 0%,
+        color-mix(in oklab, var(--tone, var(--color-primary)) 24%, transparent),
+        transparent 70%
+      ),
+      radial-gradient(
+        ellipse 50% 80% at 0% 100%,
+        color-mix(in oklab, var(--color-secondary) 12%, transparent),
+        transparent 70%
+      );
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image:
+      linear-gradient(
+        color-mix(in oklab, var(--color-base-content) 6%, transparent) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        90deg,
+        color-mix(in oklab, var(--color-base-content) 6%, transparent) 1px,
+        transparent 1px
+      );
+    background-size: 32px 32px;
+    mask-image: linear-gradient(to bottom, black, transparent);
+  }
+}
+
+@keyframes ember-rise {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate(var(--drift), -24rem);
+    opacity: 0;
+  }
+}
+
+.prose h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 2.5em;
+  letter-spacing: -0.02em;
+  scroll-margin-top: 6rem;
+
+  &::before {
+    content: "";
+    flex: none;
+    width: 0.625rem;
+    height: 0.625rem;
+    background: var(--tone, var(--color-primary));
+    box-shadow: 0 0 14px var(--tone, var(--color-primary));
+  }
+
+  &:first-child {
+    margin-top: 0;
+  }
+}
+
+.prose a {
+  color: var(--color-primary);
+}
+
+.prose :not(pre) > code {
+  padding-inline: 0.3em;
+}
+
+.prose li::marker {
+  color: var(--tone, var(--color-primary));
+}
+
+/* Lists whose items open with a bold lead ("**Fills forms.** ...") render as tiles. */
+.prose ul:has(> li > strong:first-child) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+    padding: 1rem 1.125rem;
+    border: var(--border) solid var(--color-base-300);
+    border-top: 2px solid var(--tone, var(--color-primary));
+    border-radius: var(--radius-box);
+    background: var(--color-base-200);
+    font-size: 0.925em;
+    line-height: 1.6;
+
+    > strong:first-child {
+      display: block;
+      margin-bottom: 0.25rem;
+      font-size: 1.075em;
+    }
+  }
+}
+
+.prose pre.astro-code {
+  border: var(--border) solid var(--color-base-300);
+  border-radius: var(--radius-box);
+  /* Shiki writes its background inline. */
+  background-color: var(--color-base-200) !important;
 }

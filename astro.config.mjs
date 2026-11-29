@@ -6,6 +6,9 @@ export default defineConfig({
   site: "https://thegoblinforge.github.io",
   base: "/",
   integrations: [mdx()],
+  markdown: {
+    shikiConfig: { theme: "vitesse-dark" },
+  },
   vite: {
     plugins: [tailwindcss()],
   },
