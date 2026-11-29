@@ -4,7 +4,7 @@ Date: 2026-05-26
 
 ## Status
 
-Accepted
+Superseded by [ADR 0003](0003-deploy-to-cloudflare-pages.md)
 
 ## Context
 
