@@ -87,6 +87,25 @@ const craftsman = await getCraftsman(locale);
     </div>
   </section>
 
+  <section class="mx-auto max-w-6xl px-6 pb-10">
+    <div class="card card-border bg-base-200 border-primary/40">
+      <div
+        class="card-body items-center gap-6 text-center sm:flex-row sm:text-left"
+      >
+        <div class="flex-1">
+          <p class="eyebrow">{t.home.savings.eyebrow}</p>
+          <h2 class="card-title justify-center text-2xl sm:justify-start">
+            {t.home.savings.title}
+          </h2>
+          <p class="text-base-content/75">{t.home.savings.body}</p>
+        </div>
+        <a href="/diagnostico" class="btn btn-primary" hreflang="es">
+          {t.home.savings.cta}
+        </a>
+      </div>
+    </div>
+  </section>
+
   <section class="mx-auto max-w-6xl px-6 pb-20">
     <div class="card card-border bg-base-200 border-base-300">
       <div
