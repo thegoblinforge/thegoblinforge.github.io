@@ -1,0 +1,4836 @@
+[
+  {
+    "uf": 38992.79,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 39,
+        "min_vez": 5,
+        "sueldo": "600k_1m",
+        "errores_semana": 1,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 14.0,
+        "costo_horas_clp": 62111,
+        "costo_errores_clp": 21500,
+        "costo_hoy_clp": 83611,
+        "C_clp": 31653,
+        "C_uf": 0.81
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 1.85
+      }
+    ]
+  },
+  {
+    "uf": 43890.85,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 25,
+        "min_vez": 6,
+        "sueldo": "600k_1m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 120,
+        "min_vez": 15,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 8,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 47,
+        "min_vez": 10,
+        "sueldo": "hasta_600k",
+        "errores_semana": 5,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 5, "rapidez": 3 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 4, "rapidez": 1 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 3, "factibilidad": 4, "rapidez": 1 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 10.8,
+        "costo_horas_clp": 47778,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 47778,
+        "C_clp": 35833,
+        "C_uf": 0.82
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 129.0,
+        "costo_horas_clp": 2150000,
+        "costo_errores_clp": 860000,
+        "costo_hoy_clp": 3010000,
+        "C_clp": 2042500,
+        "C_uf": 46.54
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 33.7,
+        "costo_horas_clp": 93565,
+        "costo_errores_clp": 268750,
+        "costo_hoy_clp": 362315,
+        "C_clp": 248345,
+        "C_uf": 5.66
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 4,
+          "rapidez": 1,
+          "impacto": 5
+        },
+        "total": 4.0
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 5,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 3.2
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 4,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 2.1
+      }
+    ]
+  },
+  {
+    "uf": 42425.72,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 102,
+        "min_vez": 45,
+        "sueldo": "600k_1m",
+        "errores_semana": 2,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 119,
+        "min_vez": 2,
+        "sueldo": "600k_1m",
+        "errores_semana": 1,
+        "costo_error": 25000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 4, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 2, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 328.9,
+        "costo_horas_clp": 1462000,
+        "costo_errores_clp": 215000,
+        "costo_hoy_clp": 1677000,
+        "C_clp": 838500,
+        "C_uf": 19.76
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 17.1,
+        "costo_horas_clp": 75807,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 183307,
+        "C_clp": 72702,
+        "C_uf": 1.71
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 4,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.95
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 2,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.6
+      }
+    ]
+  },
+  {
+    "uf": 42944.81,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 30,
+        "min_vez": 10,
+        "sueldo": "600k_1m",
+        "errores_semana": 7,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 53,
+        "min_vez": 2,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 87,
+        "min_vez": 30,
+        "sueldo": "1.5m_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 2, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 2, "factibilidad": 4, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 4, "factibilidad": 3, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 21.5,
+        "costo_horas_clp": 95556,
+        "costo_errores_clp": 376250,
+        "costo_hoy_clp": 471806,
+        "C_clp": 117951,
+        "C_uf": 2.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 7.6,
+        "costo_horas_clp": 84407,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 84407,
+        "C_clp": 21102,
+        "C_uf": 0.49
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 187.0,
+        "costo_horas_clp": 2078333,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 2078333,
+        "C_clp": 1039167,
+        "C_uf": 24.2
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 3,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.75
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 2,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.35
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 4,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 1.85
+      }
+    ]
+  },
+  {
+    "uf": 43675.38,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 74,
+        "min_vez": 2,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 0,
+        "costo_error": 80000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 5, "rapidez": 4 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 10.6,
+        "costo_horas_clp": 176778,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 176778,
+        "C_clp": 176778,
+        "C_uf": 4.05
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 5,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 3.4
+      }
+    ]
+  },
+  {
+    "uf": 41017.94,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 64,
+        "min_vez": 5,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 76,
+        "min_vez": 2,
+        "sueldo": "600k_1m",
+        "errores_semana": 0,
+        "costo_error": 25000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 5, "rapidez": 3 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 5, "rapidez": 3 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 22.9,
+        "costo_horas_clp": 254815,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 254815,
+        "C_clp": 127407,
+        "C_uf": 3.11
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 10.9,
+        "costo_horas_clp": 48415,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 48415,
+        "C_clp": 36311,
+        "C_uf": 0.89
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 5,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.45
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 5,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.2
+      }
+    ]
+  },
+  {
+    "uf": 40724.04,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 67,
+        "min_vez": 10,
+        "sueldo": "hasta_600k"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 65,
+        "min_vez": 45,
+        "sueldo": "1.5m_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 4, "rapidez": 1 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 4, "factibilidad": 5, "rapidez": 3 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 48.0,
+        "costo_horas_clp": 133380,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 133380,
+        "C_clp": 100035,
+        "C_uf": 2.46
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 209.6,
+        "costo_horas_clp": 2329167,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 2329167,
+        "C_clp": 2329167,
+        "C_uf": 57.19
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 5,
+          "rapidez": 3,
+          "impacto": 5
+        },
+        "total": 4.35
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 4,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 1.85
+      }
+    ]
+  },
+  {
+    "uf": 43701.0,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 145,
+        "min_vez": 10,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 132,
+        "min_vez": 2,
+        "sueldo": "1m_1.5m",
+        "errores_semana": 4,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 87,
+        "min_vez": 15,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 5,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 2, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 2, "factibilidad": 1, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 103.9,
+        "costo_horas_clp": 1154630,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1154630,
+        "C_clp": 288657,
+        "C_uf": 6.61
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 18.9,
+        "costo_horas_clp": 131389,
+        "costo_errores_clp": 86000,
+        "costo_hoy_clp": 217389,
+        "C_clp": 195889,
+        "C_uf": 4.48
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 93.5,
+        "costo_horas_clp": 1039167,
+        "costo_errores_clp": 268750,
+        "costo_hoy_clp": 1307917,
+        "C_clp": 394167,
+        "C_uf": 9.02
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 3.0
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 2,
+          "rapidez": 1,
+          "impacto": 2
+        },
+        "total": 2.55
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 1,
+          "rapidez": 1,
+          "impacto": 3
+        },
+        "total": 1.95
+      }
+    ]
+  },
+  {
+    "uf": 41178.58,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 124,
+        "min_vez": 10,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 8,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 92,
+        "min_vez": 30,
+        "sueldo": "hasta_600k"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 3, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 5, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 88.9,
+        "costo_horas_clp": 1481111,
+        "costo_errores_clp": 860000,
+        "costo_hoy_clp": 2341111,
+        "C_clp": 1540833,
+        "C_uf": 37.42
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 197.8,
+        "costo_horas_clp": 549444,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 549444,
+        "C_clp": 274722,
+        "C_uf": 6.67
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 3,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 3.85
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 5,
+          "rapidez": 2,
+          "impacto": 2
+        },
+        "total": 2.85
+      }
+    ]
+  },
+  {
+    "uf": 39159.42,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 37,
+        "min_vez": 2,
+        "sueldo": "600k_1m",
+        "errores_semana": 4,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 147,
+        "min_vez": 30,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 1,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 1, "rapidez": 2 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 1, "rapidez": 2 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 5.3,
+        "costo_horas_clp": 23570,
+        "costo_errores_clp": 215000,
+        "costo_hoy_clp": 238570,
+        "C_clp": 71428,
+        "C_uf": 1.82
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 316.1,
+        "costo_horas_clp": 3511667,
+        "costo_errores_clp": 21500,
+        "costo_hoy_clp": 3533167,
+        "C_clp": 2639125,
+        "C_uf": 67.39
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 1,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 2.6
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 1,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 1.95
+      }
+    ]
+  },
+  {
+    "uf": 38946.79,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 61,
+        "min_vez": 6,
+        "sueldo": "mas_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 71,
+        "min_vez": 5,
+        "sueldo": "600k_1m"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 36,
+        "min_vez": 30,
+        "sueldo": "hasta_600k",
+        "errores_semana": 2,
+        "costo_error": 80000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 4, "rapidez": 5 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 5, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 3, "factibilidad": 3, "rapidez": 1 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 26.2,
+        "costo_horas_clp": 437167,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 437167,
+        "C_clp": 109292,
+        "C_uf": 2.81
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 25.4,
+        "costo_horas_clp": 113074,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 113074,
+        "C_clp": 56537,
+        "C_uf": 1.45
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 77.4,
+        "costo_horas_clp": 215000,
+        "costo_errores_clp": 688000,
+        "costo_hoy_clp": 903000,
+        "C_clp": 731000,
+        "C_uf": 18.77
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 4,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 3.4
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 3,
+          "rapidez": 1,
+          "impacto": 5
+        },
+        "total": 3.3
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 5,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 2.5
+      }
+    ]
+  },
+  {
+    "uf": 44033.01,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 72,
+        "min_vez": 15,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 7,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 38,
+        "min_vez": 30,
+        "sueldo": "hasta_600k",
+        "errores_semana": 5,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 31,
+        "min_vez": 10,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 3,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 4, "rapidez": 4 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 3, "factibilidad": 3, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 77.4,
+        "costo_horas_clp": 860000,
+        "costo_errores_clp": 150500,
+        "costo_hoy_clp": 1010500,
+        "C_clp": 935250,
+        "C_uf": 21.24
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 81.7,
+        "costo_horas_clp": 226944,
+        "costo_errores_clp": 268750,
+        "costo_hoy_clp": 495694,
+        "C_clp": 371771,
+        "C_uf": 8.44
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 22.2,
+        "costo_horas_clp": 246852,
+        "costo_errores_clp": 64500,
+        "costo_hoy_clp": 311352,
+        "C_clp": 110088,
+        "C_uf": 2.5
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 4,
+          "rapidez": 4,
+          "impacto": 5
+        },
+        "total": 4.35
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 2
+        },
+        "total": 2.85
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 3,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.3
+      }
+    ]
+  },
+  {
+    "uf": 43651.42,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 116,
+        "min_vez": 15,
+        "sueldo": "600k_1m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 126,
+        "min_vez": 30,
+        "sueldo": "1m_1.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 2, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 124.7,
+        "costo_horas_clp": 554222,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 554222,
+        "C_clp": 277111,
+        "C_uf": 6.35
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 270.9,
+        "costo_horas_clp": 1881250,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1881250,
+        "C_clp": 940625,
+        "C_uf": 21.55
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 3.65
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 2,
+          "rapidez": 2,
+          "impacto": 2
+        },
+        "total": 2.75
+      }
+    ]
+  },
+  {
+    "uf": 38718.87,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 13,
+        "min_vez": 15,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 0,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 128,
+        "min_vez": 5,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 107,
+        "min_vez": 5,
+        "sueldo": "600k_1m",
+        "errores_semana": 4,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 3, "factibilidad": 4, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 4, "rapidez": 1 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 4, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 14.0,
+        "costo_horas_clp": 155278,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 155278,
+        "C_clp": 155278,
+        "C_uf": 4.01
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 45.9,
+        "costo_horas_clp": 509630,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 509630,
+        "C_clp": 382222,
+        "C_uf": 9.87
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 38.3,
+        "costo_horas_clp": 170407,
+        "costo_errores_clp": 215000,
+        "costo_hoy_clp": 385407,
+        "C_clp": 181556,
+        "C_uf": 4.69
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.55
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 4,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 2.3
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 4,
+          "rapidez": 1,
+          "impacto": 3
+        },
+        "total": 2.3
+      }
+    ]
+  },
+  {
+    "uf": 43312.6,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 23,
+        "min_vez": 30,
+        "sueldo": "hasta_600k",
+        "errores_semana": 1,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 85,
+        "min_vez": 15,
+        "sueldo": "mas_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 5, "rapidez": 4 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 2, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 49.4,
+        "costo_horas_clp": 137361,
+        "costo_errores_clp": 53750,
+        "costo_hoy_clp": 191111,
+        "C_clp": 74653,
+        "C_uf": 1.72
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 91.4,
+        "costo_horas_clp": 1522917,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1522917,
+        "C_clp": 1522917,
+        "C_uf": 35.16
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 5,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 3.4
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 2,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.3
+      }
+    ]
+  },
+  {
+    "uf": 39615.13,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 80,
+        "min_vez": 6,
+        "sueldo": "1m_1.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 64,
+        "min_vez": 5,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 5,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 9,
+        "min_vez": 15,
+        "sueldo": "600k_1m",
+        "errores_semana": 3,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 1, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 4, "factibilidad": 2, "rapidez": 2 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 4, "factibilidad": 4, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 34.4,
+        "costo_horas_clp": 238889,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 238889,
+        "C_clp": 59722,
+        "C_uf": 1.51
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 22.9,
+        "costo_horas_clp": 254815,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 362315,
+        "C_clp": 144329,
+        "C_uf": 3.64
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 9.7,
+        "costo_horas_clp": 43000,
+        "costo_errores_clp": 64500,
+        "costo_hoy_clp": 107500,
+        "C_clp": 10750,
+        "C_uf": 0.27
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 4,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 2,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 2.15
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 1,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 2.0
+      }
+    ]
+  },
+  {
+    "uf": 43890.25,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 143,
+        "min_vez": 10,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 7,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 4, "rapidez": 1 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 102.5,
+        "costo_horas_clp": 1708056,
+        "costo_errores_clp": 376250,
+        "costo_hoy_clp": 2084306,
+        "C_clp": 1042153,
+        "C_uf": 23.74
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 4,
+          "rapidez": 1,
+          "impacto": 5
+        },
+        "total": 3.25
+      }
+    ]
+  },
+  {
+    "uf": 39793.33,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 26,
+        "min_vez": 10,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 63,
+        "min_vez": 15,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 123,
+        "min_vez": 6,
+        "sueldo": "1m_1.5m",
+        "errores_semana": 1,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 3, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 5, "rapidez": 4 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 2, "factibilidad": 3, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 18.6,
+        "costo_horas_clp": 207037,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 207037,
+        "C_clp": 155278,
+        "C_uf": 3.9
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 67.7,
+        "costo_horas_clp": 752500,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 752500,
+        "C_clp": 564375,
+        "C_uf": 14.18
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 52.9,
+        "costo_horas_clp": 367292,
+        "costo_errores_clp": 21500,
+        "costo_hoy_clp": 388792,
+        "C_clp": 91823,
+        "C_uf": 2.31
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 5,
+          "rapidez": 4,
+          "impacto": 5
+        },
+        "total": 3.8
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 3,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 3.2
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 3,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 1.65
+      }
+    ]
+  },
+  {
+    "uf": 39278.03,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 131,
+        "min_vez": 10,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 6,
+        "costo_error": 80000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 93,
+        "min_vez": 10,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 130,
+        "min_vez": 2,
+        "sueldo": "1.5m_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 5, "rapidez": 4 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 4, "factibilidad": 2, "rapidez": 3 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 4, "factibilidad": 3, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 93.9,
+        "costo_horas_clp": 1564722,
+        "costo_errores_clp": 2064000,
+        "costo_hoy_clp": 3628722,
+        "C_clp": 2330361,
+        "C_uf": 59.33
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 66.6,
+        "costo_horas_clp": 740556,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 740556,
+        "C_clp": 740556,
+        "C_uf": 18.85
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 18.6,
+        "costo_horas_clp": 207037,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 207037,
+        "C_clp": 51759,
+        "C_uf": 1.32
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 5,
+          "rapidez": 4,
+          "impacto": 5
+        },
+        "total": 4.55
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 2,
+          "rapidez": 3,
+          "impacto": 5
+        },
+        "total": 3.75
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 3,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 2.15
+      }
+    ]
+  },
+  {
+    "uf": 39923.65,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 136,
+        "min_vez": 6,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 3,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 3, "rapidez": 4 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 58.5,
+        "costo_horas_clp": 974667,
+        "costo_errores_clp": 64500,
+        "costo_hoy_clp": 1039167,
+        "C_clp": 1023042,
+        "C_uf": 25.62
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 3,
+          "rapidez": 4,
+          "impacto": 5
+        },
+        "total": 4.4
+      }
+    ]
+  },
+  {
+    "uf": 41863.34,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 103,
+        "min_vez": 10,
+        "sueldo": "mas_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 95,
+        "min_vez": 45,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 3,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 122,
+        "min_vez": 15,
+        "sueldo": "hasta_600k",
+        "errores_semana": 6,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 2, "factibilidad": 3, "rapidez": 2 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 73.8,
+        "costo_horas_clp": 1230278,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1230278,
+        "C_clp": 1230278,
+        "C_uf": 29.39
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 306.4,
+        "costo_horas_clp": 3404167,
+        "costo_errores_clp": 64500,
+        "costo_hoy_clp": 3468667,
+        "C_clp": 3404167,
+        "C_uf": 81.32
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 131.2,
+        "costo_horas_clp": 364306,
+        "costo_errores_clp": 129000,
+        "costo_hoy_clp": 493306,
+        "C_clp": 123326,
+        "C_uf": 2.95
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 4.4
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.05
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 3,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 1.85
+      }
+    ]
+  },
+  {
+    "uf": 39145.81,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 103,
+        "min_vez": 15,
+        "sueldo": "1m_1.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 4, "rapidez": 2 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 110.7,
+        "costo_horas_clp": 768924,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 768924,
+        "C_clp": 576693,
+        "C_uf": 14.73
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 4,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.95
+      }
+    ]
+  },
+  {
+    "uf": 44723.97,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 6,
+        "min_vez": 5,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 6,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 43,
+        "min_vez": 5,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 0,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 3, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 2.1,
+        "costo_horas_clp": 35833,
+        "costo_errores_clp": 129000,
+        "costo_hoy_clp": 164833,
+        "C_clp": 59125,
+        "C_uf": 1.32
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 15.4,
+        "costo_horas_clp": 171204,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 171204,
+        "C_clp": 42801,
+        "C_uf": 0.96
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 3,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.45
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.3
+      }
+    ]
+  },
+  {
+    "uf": 42722.2,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 9,
+        "min_vez": 30,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 145,
+        "min_vez": 5,
+        "sueldo": "1m_1.5m",
+        "errores_semana": 8,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 34,
+        "min_vez": 45,
+        "sueldo": "mas_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 3, "rapidez": 4 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 4 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 2, "factibilidad": 1, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 19.3,
+        "costo_horas_clp": 215000,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 215000,
+        "C_clp": 53750,
+        "C_uf": 1.26
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 52.0,
+        "costo_horas_clp": 360822,
+        "costo_errores_clp": 172000,
+        "costo_hoy_clp": 532822,
+        "C_clp": 446822,
+        "C_uf": 10.46
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 109.6,
+        "costo_horas_clp": 1827500,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1827500,
+        "C_clp": 1827500,
+        "C_uf": 42.78
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 1,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 2.85
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 3,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 2.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 4,
+          "impacto": 3
+        },
+        "total": 2.75
+      }
+    ]
+  },
+  {
+    "uf": 39423.08,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 9,
+        "min_vez": 10,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 18,
+        "min_vez": 15,
+        "sueldo": "1m_1.5m",
+        "errores_semana": 3,
+        "costo_error": 80000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 1, "rapidez": 4 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 2, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 6.4,
+        "costo_horas_clp": 71667,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 71667,
+        "C_clp": 35833,
+        "C_uf": 0.91
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 19.3,
+        "costo_horas_clp": 134375,
+        "costo_errores_clp": 1032000,
+        "costo_hoy_clp": 1166375,
+        "C_clp": 807594,
+        "C_uf": 20.49
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 1,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 2.6
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 2,
+          "rapidez": 1,
+          "impacto": 5
+        },
+        "total": 2.6
+      }
+    ]
+  },
+  {
+    "uf": 44906.59,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 75,
+        "min_vez": 45,
+        "sueldo": "hasta_600k"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 41,
+        "min_vez": 5,
+        "sueldo": "hasta_600k"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 4, "rapidez": 5 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 4, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 241.9,
+        "costo_horas_clp": 671875,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 671875,
+        "C_clp": 335938,
+        "C_uf": 7.48
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 14.7,
+        "costo_horas_clp": 40810,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 40810,
+        "C_clp": 10203,
+        "C_uf": 0.23
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 4,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 3.0
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 4,
+          "rapidez": 5,
+          "impacto": 2
+        },
+        "total": 2.75
+      }
+    ]
+  },
+  {
+    "uf": 42565.03,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 23,
+        "min_vez": 45,
+        "sueldo": "hasta_600k",
+        "errores_semana": 2,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 4, "rapidez": 4 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 74.2,
+        "costo_horas_clp": 206042,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 313542,
+        "C_clp": 181406,
+        "C_uf": 4.26
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 4,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 2.2
+      }
+    ]
+  },
+  {
+    "uf": 38986.16,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 140,
+        "min_vez": 6,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 3,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 135,
+        "min_vez": 15,
+        "sueldo": "600k_1m",
+        "errores_semana": 8,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 135,
+        "min_vez": 2,
+        "sueldo": "600k_1m",
+        "errores_semana": 3,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 1, "rapidez": 4 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 3 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 1, "factibilidad": 2, "rapidez": 3 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 60.2,
+        "costo_horas_clp": 668889,
+        "costo_errores_clp": 161250,
+        "costo_hoy_clp": 830139,
+        "C_clp": 789826,
+        "C_uf": 20.26
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 145.1,
+        "costo_horas_clp": 645000,
+        "costo_errores_clp": 430000,
+        "costo_hoy_clp": 1075000,
+        "C_clp": 483750,
+        "C_uf": 12.41
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 19.3,
+        "costo_horas_clp": 86000,
+        "costo_errores_clp": 64500,
+        "costo_hoy_clp": 150500,
+        "C_clp": 112875,
+        "C_uf": 2.9
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 1,
+          "rapidez": 4,
+          "impacto": 5
+        },
+        "total": 3.0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 3,
+          "impacto": 4
+        },
+        "total": 2.9
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 2,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 1.6
+      }
+    ]
+  },
+  {
+    "uf": 39853.79,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 35,
+        "min_vez": 45,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 40,
+        "min_vez": 45,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 7,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 86,
+        "min_vez": 15,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 4,
+        "costo_error": 25000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 5, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 1, "factibilidad": 3, "rapidez": 4 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 112.9,
+        "costo_horas_clp": 1254167,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1254167,
+        "C_clp": 313542,
+        "C_uf": 7.87
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 129.0,
+        "costo_horas_clp": 1433333,
+        "costo_errores_clp": 752500,
+        "costo_hoy_clp": 2185833,
+        "C_clp": 1281042,
+        "C_uf": 32.14
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 92.5,
+        "costo_horas_clp": 1027222,
+        "costo_errores_clp": 430000,
+        "costo_hoy_clp": 1457222,
+        "C_clp": 621111,
+        "C_uf": 15.58
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 5,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 4.4
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 3,
+          "rapidez": 4,
+          "impacto": 5
+        },
+        "total": 3.4
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 1,
+          "impacto": 2
+        },
+        "total": 1.8
+      }
+    ]
+  },
+  {
+    "uf": 41804.88,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 122,
+        "min_vez": 6,
+        "sueldo": "hasta_600k"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 4, "rapidez": 3 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 52.5,
+        "costo_horas_clp": 145722,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 145722,
+        "C_clp": 145722,
+        "C_uf": 3.49
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 4,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 3.0
+      }
+    ]
+  },
+  {
+    "uf": 42204.08,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 89,
+        "min_vez": 10,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 7,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 146,
+        "min_vez": 15,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 2,
+        "costo_error": 80000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 2, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 4, "rapidez": 1 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 63.8,
+        "costo_horas_clp": 708704,
+        "costo_errores_clp": 376250,
+        "costo_hoy_clp": 1084954,
+        "C_clp": 177176,
+        "C_uf": 4.2
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 156.9,
+        "costo_horas_clp": 2615833,
+        "costo_errores_clp": 688000,
+        "costo_hoy_clp": 3303833,
+        "C_clp": 1307917,
+        "C_uf": 30.99
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 4,
+          "rapidez": 1,
+          "impacto": 5
+        },
+        "total": 4.0
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 2,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 1.2
+      }
+    ]
+  },
+  {
+    "uf": 41804.41,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 137,
+        "min_vez": 5,
+        "sueldo": "hasta_600k",
+        "errores_semana": 0,
+        "costo_error": 80000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 144,
+        "min_vez": 2,
+        "sueldo": "600k_1m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 3, "factibilidad": 5, "rapidez": 1 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 2 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 49.1,
+        "costo_horas_clp": 136366,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 136366,
+        "C_clp": 68183,
+        "C_uf": 1.63
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 20.6,
+        "costo_horas_clp": 91733,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 91733,
+        "C_clp": 22933,
+        "C_uf": 0.55
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 5,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 2.3
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 1.65
+      }
+    ]
+  },
+  {
+    "uf": 42360.23,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 79,
+        "min_vez": 5,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 4,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 94,
+        "min_vez": 6,
+        "sueldo": "hasta_600k",
+        "errores_semana": 6,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 144,
+        "min_vez": 2,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 1,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 5, "rapidez": 4 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 1, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 4, "factibilidad": 2, "rapidez": 2 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 28.3,
+        "costo_horas_clp": 314537,
+        "costo_errores_clp": 215000,
+        "costo_hoy_clp": 529537,
+        "C_clp": 211019,
+        "C_uf": 4.98
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 40.4,
+        "costo_horas_clp": 112278,
+        "costo_errores_clp": 322500,
+        "costo_hoy_clp": 434778,
+        "C_clp": 28069,
+        "C_uf": 0.66
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 20.6,
+        "costo_horas_clp": 344000,
+        "costo_errores_clp": 53750,
+        "costo_hoy_clp": 397750,
+        "C_clp": 126312,
+        "C_uf": 2.98
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 5,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 3.15
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 2,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 2.15
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 1,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 1.9
+      }
+    ]
+  },
+  {
+    "uf": 42131.62,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 56,
+        "min_vez": 45,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 6,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 13,
+        "min_vez": 10,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 3,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 90,
+        "min_vez": 2,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 4,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 3, "factibilidad": 4, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 2, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 2, "factibilidad": 4, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 180.6,
+        "costo_horas_clp": 2006667,
+        "costo_errores_clp": 129000,
+        "costo_hoy_clp": 2135667,
+        "C_clp": 2038917,
+        "C_uf": 48.39
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 9.3,
+        "costo_horas_clp": 103519,
+        "costo_errores_clp": 322500,
+        "costo_hoy_clp": 426019,
+        "C_clp": 345394,
+        "C_uf": 8.2
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 12.9,
+        "costo_horas_clp": 215000,
+        "costo_errores_clp": 215000,
+        "costo_hoy_clp": 430000,
+        "C_clp": 107500,
+        "C_uf": 2.55
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 4,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.7
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 2,
+          "rapidez": 2,
+          "impacto": 2
+        },
+        "total": 2.75
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 4,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.25
+      }
+    ]
+  },
+  {
+    "uf": 44026.13,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 148,
+        "min_vez": 30,
+        "sueldo": "1m_1.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 125,
+        "min_vez": 6,
+        "sueldo": "1.5m_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 2, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 4, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 318.2,
+        "costo_horas_clp": 2209722,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 2209722,
+        "C_clp": 1104861,
+        "C_uf": 25.1
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 53.8,
+        "costo_horas_clp": 597222,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 597222,
+        "C_clp": 597222,
+        "C_uf": 13.57
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 4,
+          "rapidez": 2,
+          "impacto": 4
+        },
+        "total": 3.35
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 2,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 2.8
+      }
+    ]
+  },
+  {
+    "uf": 40826.1,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 38,
+        "min_vez": 45,
+        "sueldo": "1m_1.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 93,
+        "min_vez": 45,
+        "sueldo": "600k_1m"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 111,
+        "min_vez": 10,
+        "sueldo": "1m_1.5m",
+        "errores_semana": 5,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 2, "rapidez": 1 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 4, "factibilidad": 1, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 3, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 122.5,
+        "costo_horas_clp": 851042,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 851042,
+        "C_clp": 851042,
+        "C_uf": 20.85
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 299.9,
+        "costo_horas_clp": 1333000,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1333000,
+        "C_clp": 1333000,
+        "C_uf": 32.65
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 79.5,
+        "costo_horas_clp": 552431,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 659931,
+        "C_clp": 138108,
+        "C_uf": 3.38
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 2,
+          "rapidez": 1,
+          "impacto": 5
+        },
+        "total": 3.35
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 1,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.35
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.3
+      }
+    ]
+  },
+  {
+    "uf": 43183.02,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 55,
+        "min_vez": 45,
+        "sueldo": "600k_1m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 14,
+        "min_vez": 15,
+        "sueldo": "600k_1m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 3, "factibilidad": 2, "rapidez": 4 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 4, "factibilidad": 3, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 177.4,
+        "costo_horas_clp": 788333,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 788333,
+        "C_clp": 591250,
+        "C_uf": 13.69
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 15.0,
+        "costo_horas_clp": 66889,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 66889,
+        "C_clp": 50167,
+        "C_uf": 1.16
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 2,
+          "rapidez": 4,
+          "impacto": 4
+        },
+        "total": 3.35
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 3,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.95
+      }
+    ]
+  },
+  {
+    "uf": 39708.73,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 100,
+        "min_vez": 10,
+        "sueldo": "mas_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 14,
+        "min_vez": 15,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 1,
+        "costo_error": 80000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 1, "rapidez": 3 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 71.7,
+        "costo_horas_clp": 1194444,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1194444,
+        "C_clp": 1194444,
+        "C_uf": 30.08
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 15.0,
+        "costo_horas_clp": 250833,
+        "costo_errores_clp": 344000,
+        "costo_hoy_clp": 594833,
+        "C_clp": 274125,
+        "C_uf": 6.9
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 4.4
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 1,
+          "rapidez": 3,
+          "impacto": 2
+        },
+        "total": 1.75
+      }
+    ]
+  },
+  {
+    "uf": 44628.03,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 87,
+        "min_vez": 2,
+        "sueldo": "hasta_600k"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 30,
+        "min_vez": 10,
+        "sueldo": "hasta_600k"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 31,
+        "min_vez": 6,
+        "sueldo": "hasta_600k",
+        "errores_semana": 5,
+        "costo_error": 80000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 4, "rapidez": 5 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 3, "rapidez": 4 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 2, "factibilidad": 4, "rapidez": 5 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 12.5,
+        "costo_horas_clp": 34639,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 34639,
+        "C_clp": 17319,
+        "C_uf": 0.39
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 21.5,
+        "costo_horas_clp": 59722,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 59722,
+        "C_clp": 14931,
+        "C_uf": 0.33
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 13.3,
+        "costo_horas_clp": 37028,
+        "costo_errores_clp": 1720000,
+        "costo_hoy_clp": 1757028,
+        "C_clp": 1308514,
+        "C_uf": 29.32
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 4,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 4.05
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 3,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 3.0
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 4,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.65
+      }
+    ]
+  },
+  {
+    "uf": 42312.24,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 125,
+        "min_vez": 15,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 4,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 28,
+        "min_vez": 5,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 4,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 84,
+        "min_vez": 45,
+        "sueldo": "1m_1.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 2, "rapidez": 4 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 1, "factibilidad": 5, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 134.4,
+        "costo_horas_clp": 1493056,
+        "costo_errores_clp": 430000,
+        "costo_hoy_clp": 1923056,
+        "C_clp": 854028,
+        "C_uf": 20.18
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 10.0,
+        "costo_horas_clp": 111481,
+        "costo_errores_clp": 430000,
+        "costo_hoy_clp": 541481,
+        "C_clp": 111481,
+        "C_uf": 2.63
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 270.9,
+        "costo_horas_clp": 1881250,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1881250,
+        "C_clp": 1881250,
+        "C_uf": 44.46
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 2,
+          "rapidez": 4,
+          "impacto": 5
+        },
+        "total": 4.2
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 5,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 4.0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.25
+      }
+    ]
+  },
+  {
+    "uf": 38465.78,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 49,
+        "min_vez": 45,
+        "sueldo": "hasta_600k"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 3, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 158.0,
+        "costo_horas_clp": 438958,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 438958,
+        "C_clp": 109740,
+        "C_uf": 2.85
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.3
+      }
+    ]
+  },
+  {
+    "uf": 38163.35,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 144,
+        "min_vez": 6,
+        "sueldo": "600k_1m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 61.9,
+        "costo_horas_clp": 275200,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 275200,
+        "C_clp": 275200,
+        "C_uf": 7.21
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 2
+        },
+        "total": 2.4
+      }
+    ]
+  },
+  {
+    "uf": 44573.48,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 108,
+        "min_vez": 10,
+        "sueldo": "mas_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 34,
+        "min_vez": 45,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 0,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 24,
+        "min_vez": 2,
+        "sueldo": "600k_1m",
+        "errores_semana": 1,
+        "costo_error": 80000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 3, "factibilidad": 4, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 5, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 5, "factibilidad": 4, "rapidez": 4 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 77.4,
+        "costo_horas_clp": 1290000,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1290000,
+        "C_clp": 1290000,
+        "C_uf": 28.94
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 109.6,
+        "costo_horas_clp": 1218333,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1218333,
+        "C_clp": 913750,
+        "C_uf": 20.5
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 3.4,
+        "costo_horas_clp": 15289,
+        "costo_errores_clp": 344000,
+        "costo_hoy_clp": 359289,
+        "C_clp": 15289,
+        "C_uf": 0.34
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 5,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 5.0
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 4,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.7
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 4,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 3.2
+      }
+    ]
+  },
+  {
+    "uf": 43369.68,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 114,
+        "min_vez": 2,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 1,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 79,
+        "min_vez": 15,
+        "sueldo": "hasta_600k"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 5, "rapidez": 1 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 1, "rapidez": 1 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 16.3,
+        "costo_horas_clp": 181556,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 289056,
+        "C_clp": 136167,
+        "C_uf": 3.14
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 84.9,
+        "costo_horas_clp": 235903,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 235903,
+        "C_clp": 235903,
+        "C_uf": 5.44
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 5,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 2.05
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 1,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 1.5
+      }
+    ]
+  },
+  {
+    "uf": 44474.07,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 83,
+        "min_vez": 2,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 4,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 31,
+        "min_vez": 6,
+        "sueldo": "mas_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 1, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 3, "rapidez": 2 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 11.9,
+        "costo_horas_clp": 198278,
+        "costo_errores_clp": 430000,
+        "costo_hoy_clp": 628278,
+        "C_clp": 99139,
+        "C_uf": 2.23
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 13.3,
+        "costo_horas_clp": 222167,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 222167,
+        "C_clp": 111083,
+        "C_uf": 2.5
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 1,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 2.2
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 3,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 1.6
+      }
+    ]
+  },
+  {
+    "uf": 41231.26,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 28,
+        "min_vez": 2,
+        "sueldo": "1m_1.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 115,
+        "min_vez": 15,
+        "sueldo": "600k_1m",
+        "errores_semana": 4,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 132,
+        "min_vez": 5,
+        "sueldo": "1.5m_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 3, "rapidez": 1 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 4, "factibilidad": 1, "rapidez": 2 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 1, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 4.0,
+        "costo_horas_clp": 27870,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 27870,
+        "C_clp": 6968,
+        "C_uf": 0.17
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 123.6,
+        "costo_horas_clp": 549444,
+        "costo_errores_clp": 86000,
+        "costo_hoy_clp": 635444,
+        "C_clp": 549444,
+        "C_uf": 13.33
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 47.3,
+        "costo_horas_clp": 525556,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 525556,
+        "C_clp": 525556,
+        "C_uf": 12.75
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 4
+        },
+        "total": 3.05
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 1,
+          "rapidez": 2,
+          "impacto": 4
+        },
+        "total": 3.0
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 3,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 2.4
+      }
+    ]
+  },
+  {
+    "uf": 41750.69,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 125,
+        "min_vez": 5,
+        "sueldo": "hasta_600k",
+        "errores_semana": 0,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 123,
+        "min_vez": 2,
+        "sueldo": "1.5m_2.5m"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 139,
+        "min_vez": 2,
+        "sueldo": "600k_1m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 2, "rapidez": 3 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 4 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 44.8,
+        "costo_horas_clp": 124421,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 124421,
+        "C_clp": 62211,
+        "C_uf": 1.49
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 17.6,
+        "costo_horas_clp": 195889,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 195889,
+        "C_clp": 97944,
+        "C_uf": 2.35
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 19.9,
+        "costo_horas_clp": 88548,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 88548,
+        "C_clp": 88548,
+        "C_uf": 2.12
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.55
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 2,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.1
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 2.05
+      }
+    ]
+  },
+  {
+    "uf": 44600.23,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 34,
+        "min_vez": 2,
+        "sueldo": "600k_1m",
+        "errores_semana": 7,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 1, "rapidez": 1 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 4.9,
+        "costo_horas_clp": 21659,
+        "costo_errores_clp": 150500,
+        "costo_hoy_clp": 172159,
+        "C_clp": 59284,
+        "C_uf": 1.33
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 1,
+          "rapidez": 1,
+          "impacto": 1
+        },
+        "total": 2.0
+      }
+    ]
+  },
+  {
+    "uf": 39583.86,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 77,
+        "min_vez": 2,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 2,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 79,
+        "min_vez": 30,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 2,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 3, "rapidez": 5 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 3, "rapidez": 1 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 11.0,
+        "costo_horas_clp": 183944,
+        "costo_errores_clp": 43000,
+        "costo_hoy_clp": 226944,
+        "C_clp": 78236,
+        "C_uf": 1.98
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 169.8,
+        "costo_horas_clp": 2830833,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 2938333,
+        "C_clp": 1496042,
+        "C_uf": 37.79
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 3,
+          "rapidez": 1,
+          "impacto": 5
+        },
+        "total": 3.8
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 3,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.2
+      }
+    ]
+  },
+  {
+    "uf": 38800.95,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 111,
+        "min_vez": 2,
+        "sueldo": "mas_2.5m",
+        "errores_semana": 2,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 5, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 15.9,
+        "costo_horas_clp": 265167,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 372667,
+        "C_clp": 279500,
+        "C_uf": 7.2
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 5,
+          "rapidez": 5,
+          "impacto": 2
+        },
+        "total": 3.95
+      }
+    ]
+  },
+  {
+    "uf": 44921.85,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 142,
+        "min_vez": 5,
+        "sueldo": "mas_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 72,
+        "min_vez": 45,
+        "sueldo": "hasta_600k",
+        "errores_semana": 7,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 3, "rapidez": 3 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 5, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 50.9,
+        "costo_horas_clp": 848056,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 848056,
+        "C_clp": 848056,
+        "C_uf": 18.88
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 232.2,
+        "costo_horas_clp": 645000,
+        "costo_errores_clp": 376250,
+        "costo_hoy_clp": 1021250,
+        "C_clp": 739062,
+        "C_uf": 16.45
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 5,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 4.0
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 3,
+          "rapidez": 3,
+          "impacto": 5
+        },
+        "total": 3.2
+      }
+    ]
+  },
+  {
+    "uf": 43028.68,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 96,
+        "min_vez": 30,
+        "sueldo": "1m_1.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 50,
+        "min_vez": 45,
+        "sueldo": "mas_2.5m"
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 144,
+        "min_vez": 2,
+        "sueldo": "1.5m_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 3, "factibilidad": 3, "rapidez": 3 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 4, "factibilidad": 4, "rapidez": 2 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 4, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 206.4,
+        "costo_horas_clp": 1433333,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 1433333,
+        "C_clp": 1433333,
+        "C_uf": 33.31
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 161.2,
+        "costo_horas_clp": 2687500,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 2687500,
+        "C_clp": 2015625,
+        "C_uf": 46.84
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 20.6,
+        "costo_horas_clp": 229333,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 229333,
+        "C_clp": 172000,
+        "C_uf": 4.0
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 4,
+          "rapidez": 2,
+          "impacto": 5
+        },
+        "total": 3.95
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 3,
+          "rapidez": 3,
+          "impacto": 5
+        },
+        "total": 3.7
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 2.55
+      }
+    ]
+  },
+  {
+    "uf": 41820.29,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 142,
+        "min_vez": 10,
+        "sueldo": "hasta_600k",
+        "errores_semana": 5,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 3, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 101.8,
+        "costo_horas_clp": 282685,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 390185,
+        "C_clp": 363310,
+        "C_uf": 8.69
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 2
+        },
+        "total": 2.65
+      }
+    ]
+  },
+  {
+    "uf": 40442.84,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 77,
+        "min_vez": 45,
+        "sueldo": "mas_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 136,
+        "min_vez": 5,
+        "sueldo": "600k_1m",
+        "errores_semana": 2,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 9,
+        "min_vez": 6,
+        "sueldo": "1m_1.5m",
+        "errores_semana": 5,
+        "costo_error": 5000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 3, "rapidez": 3 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 3, "rapidez": 4 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 4, "factibilidad": 5, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 248.3,
+        "costo_horas_clp": 4138750,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 4138750,
+        "C_clp": 1034688,
+        "C_uf": 25.58
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 48.7,
+        "costo_horas_clp": 216593,
+        "costo_errores_clp": 215000,
+        "costo_hoy_clp": 431593,
+        "C_clp": 162444,
+        "C_uf": 4.02
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 3.9,
+        "costo_horas_clp": 26875,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 134375,
+        "C_clp": 107500,
+        "C_uf": 2.66
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 5,
+          "rapidez": 5,
+          "impacto": 1
+        },
+        "total": 3.35
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 3,
+          "rapidez": 3,
+          "impacto": 5
+        },
+        "total": 3.2
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 3,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 2.5
+      }
+    ]
+  },
+  {
+    "uf": 41582.49,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 21,
+        "min_vez": 6,
+        "sueldo": "mas_2.5m"
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 106,
+        "min_vez": 30,
+        "sueldo": "hasta_600k",
+        "errores_semana": 7,
+        "costo_error": 12500
+      },
+      {
+        "proceso": "Tarea 2",
+        "veces_semana": 24,
+        "min_vez": 6,
+        "sueldo": "600k_1m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 4, "factibilidad": 3, "rapidez": 4 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 5, "factibilidad": 5, "rapidez": 1 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": { "urgencia": 4, "factibilidad": 4, "rapidez": 4 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 9.0,
+        "costo_horas_clp": 150500,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 150500,
+        "C_clp": 75250,
+        "C_uf": 1.81
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 227.9,
+        "costo_horas_clp": 633056,
+        "costo_errores_clp": 376250,
+        "costo_hoy_clp": 1009306,
+        "C_clp": 727118,
+        "C_uf": 17.49
+      },
+      {
+        "nombre": "Tarea 2",
+        "horas_mes": 10.3,
+        "costo_horas_clp": 45867,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 45867,
+        "C_clp": 22933,
+        "C_uf": 0.55
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 5,
+          "rapidez": 1,
+          "impacto": 5
+        },
+        "total": 4.2
+      },
+      {
+        "nombre": "Tarea 2",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 4,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 2.95
+      },
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 4,
+          "factibilidad": 3,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 2.75
+      }
+    ]
+  },
+  {
+    "uf": 38239.33,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 128,
+        "min_vez": 15,
+        "sueldo": "1.5m_2.5m",
+        "errores_semana": 7,
+        "costo_error": 25000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 105,
+        "min_vez": 30,
+        "sueldo": "600k_1m",
+        "errores_semana": 5,
+        "costo_error": 80000
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 1, "rapidez": 5 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 1, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.5
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 137.6,
+        "costo_horas_clp": 1528889,
+        "costo_errores_clp": 752500,
+        "costo_hoy_clp": 2281389,
+        "C_clp": 1328819,
+        "C_uf": 34.75
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 225.8,
+        "costo_horas_clp": 1003333,
+        "costo_errores_clp": 1720000,
+        "costo_hoy_clp": 2723333,
+        "C_clp": 1110833,
+        "C_uf": 29.05
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 1,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 3.45
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 3.4
+      }
+    ]
+  },
+  {
+    "uf": 40370.0,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 3,
+        "min_vez": 10,
+        "sueldo": "hasta_600k",
+        "errores_semana": 3,
+        "costo_error": 80000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 81,
+        "min_vez": 5,
+        "sueldo": "1.5m_2.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 3, "rapidez": 5 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.25
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 2, "factibilidad": 3, "rapidez": 2 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 2.1,
+        "costo_horas_clp": 5972,
+        "costo_errores_clp": 1032000,
+        "costo_hoy_clp": 1037972,
+        "C_clp": 263972,
+        "C_uf": 6.54
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 29.0,
+        "costo_horas_clp": 322500,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 322500,
+        "C_clp": 80625,
+        "C_uf": 2.0
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 3,
+          "rapidez": 5,
+          "impacto": 2
+        },
+        "total": 2.8
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 3,
+          "rapidez": 2,
+          "impacto": 1
+        },
+        "total": 1.85
+      }
+    ]
+  },
+  {
+    "uf": 38847.74,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 61,
+        "min_vez": 15,
+        "sueldo": "1m_1.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 5, "factibilidad": 5, "rapidez": 1 },
+        "reduccion_horas": 1,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 65.6,
+        "costo_horas_clp": 455382,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 455382,
+        "C_clp": 455382,
+        "C_uf": 11.72
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 5,
+          "factibilidad": 5,
+          "rapidez": 1,
+          "impacto": 4
+        },
+        "total": 3.85
+      }
+    ]
+  },
+  {
+    "uf": 43665.32,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 39,
+        "min_vez": 45,
+        "sueldo": "1m_1.5m"
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 1, "factibilidad": 1, "rapidez": 4 },
+        "reduccion_horas": 0.25,
+        "reduccion_errores": 0.75
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 125.8,
+        "costo_horas_clp": 873437,
+        "costo_errores_clp": 0,
+        "costo_hoy_clp": 873437,
+        "C_clp": 218359,
+        "C_uf": 5.0
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 1,
+          "factibilidad": 1,
+          "rapidez": 4,
+          "impacto": 1
+        },
+        "total": 1.6
+      }
+    ]
+  },
+  {
+    "uf": 44320.39,
+    "tareas": [
+      {
+        "proceso": "Tarea 0",
+        "veces_semana": 55,
+        "min_vez": 30,
+        "sueldo": "1m_1.5m",
+        "errores_semana": 5,
+        "costo_error": 5000
+      },
+      {
+        "proceso": "Tarea 1",
+        "veces_semana": 25,
+        "min_vez": 6,
+        "sueldo": "hasta_600k",
+        "errores_semana": 6,
+        "costo_error": 12500
+      }
+    ],
+    "juicio": [
+      {
+        "nombre": "Tarea 0",
+        "notas": { "urgencia": 2, "factibilidad": 2, "rapidez": 5 },
+        "reduccion_horas": 0.75,
+        "reduccion_errores": 0.5
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": { "urgencia": 3, "factibilidad": 5, "rapidez": 3 },
+        "reduccion_horas": 0.5,
+        "reduccion_errores": 0
+      }
+    ],
+    "dolores": [
+      {
+        "nombre": "Tarea 0",
+        "horas_mes": 118.2,
+        "costo_horas_clp": 821181,
+        "costo_errores_clp": 107500,
+        "costo_hoy_clp": 928681,
+        "C_clp": 669635,
+        "C_uf": 15.11
+      },
+      {
+        "nombre": "Tarea 1",
+        "horas_mes": 10.8,
+        "costo_horas_clp": 29861,
+        "costo_errores_clp": 322500,
+        "costo_hoy_clp": 352361,
+        "C_clp": 14931,
+        "C_uf": 0.34
+      }
+    ],
+    "matriz": [
+      {
+        "nombre": "Tarea 0",
+        "notas": {
+          "urgencia": 2,
+          "factibilidad": 2,
+          "rapidez": 5,
+          "impacto": 5
+        },
+        "total": 3.65
+      },
+      {
+        "nombre": "Tarea 1",
+        "notas": {
+          "urgencia": 3,
+          "factibilidad": 5,
+          "rapidez": 3,
+          "impacto": 1
+        },
+        "total": 2.7
+      }
+    ]
+  }
+]

@@ -1,0 +1,185 @@
+[
+  {
+    "id": "distribuidora-pedidos",
+    "borrador": true,
+    "form": {
+      "rubro": "Distribuidora de panadería artesanal",
+      "tamano": "6-15",
+      "herramientas": ["WhatsApp", "Excel/Sheets"],
+      "urgencia": "este_mes",
+      "tareas": [
+        {
+          "proceso": "Tomar pedidos de clientes por WhatsApp y pasarlos a una planilla",
+          "veces_semana": 120,
+          "min_vez": 6,
+          "errores_semana": 4,
+          "costo_error": 25000,
+          "sueldo": "600k_1m"
+        },
+        {
+          "proceso": "Armar la hoja de ruta de reparto cada tarde",
+          "veces_semana": 5,
+          "min_vez": 30,
+          "sueldo": "600k_1m"
+        }
+      ]
+    },
+    "esperado": {
+      "prioritaria": 0,
+      "notas": [
+        { "urgencia": 4, "factibilidad": 4, "rapidez": 4 },
+        { "urgencia": 3, "factibilidad": 3, "rapidez": 3 }
+      ]
+    }
+  },
+  {
+    "id": "veterinaria-recordatorios",
+    "borrador": true,
+    "form": {
+      "rubro": "Clínica veterinaria",
+      "tamano": "6-15",
+      "herramientas": ["WhatsApp", "sistema propio", "papel"],
+      "urgencia": "1_3_meses",
+      "tareas": [
+        {
+          "proceso": "Llamar a dueños para recordar vacunas y controles",
+          "veces_semana": 40,
+          "min_vez": 4,
+          "sueldo": "600k_1m"
+        },
+        {
+          "proceso": "Agendar horas por teléfono y WhatsApp",
+          "veces_semana": 60,
+          "min_vez": 5,
+          "errores_semana": 3,
+          "costo_error": 15000,
+          "sueldo": "600k_1m"
+        },
+        {
+          "proceso": "Pasar fichas de papel al sistema",
+          "veces_semana": 15,
+          "min_vez": 10,
+          "sueldo": "600k_1m"
+        }
+      ]
+    },
+    "esperado": {
+      "prioritaria": 1,
+      "notas": [
+        { "urgencia": 2, "factibilidad": 4, "rapidez": 4 },
+        { "urgencia": 3, "factibilidad": 4, "rapidez": 3 },
+        { "urgencia": 2, "factibilidad": 2, "rapidez": 2 }
+      ]
+    }
+  },
+  {
+    "id": "contador-cobranza",
+    "borrador": true,
+    "form": {
+      "rubro": "Estudio contable",
+      "tamano": "1-5",
+      "herramientas": ["correo", "Excel/Sheets"],
+      "urgencia": "este_mes",
+      "tareas": [
+        {
+          "proceso": "Perseguir a clientes por correo para que envíen facturas y documentos del mes",
+          "veces_semana": 25,
+          "min_vez": 8,
+          "sueldo": "1.5m_2.5m"
+        },
+        {
+          "proceso": "Digitar facturas recibidas en planilla",
+          "veces_semana": 30,
+          "min_vez": 5,
+          "errores_semana": 2,
+          "costo_error": 40000,
+          "sueldo": "600k_1m"
+        }
+      ]
+    },
+    "esperado": {
+      "prioritaria": 0,
+      "notas": [
+        { "urgencia": 5, "factibilidad": 4, "rapidez": 4 },
+        { "urgencia": 4, "factibilidad": 3, "rapidez": 3 }
+      ]
+    }
+  },
+  {
+    "id": "restaurante-inventario",
+    "borrador": true,
+    "form": {
+      "rubro": "Restaurante",
+      "tamano": "6-15",
+      "herramientas": ["WhatsApp", "papel"],
+      "urgencia": "sin_fecha",
+      "tareas": [
+        {
+          "proceso": "Contar inventario y pedir a proveedores por WhatsApp",
+          "veces_semana": 6,
+          "min_vez": 45,
+          "errores_semana": 2,
+          "costo_error": 30000,
+          "sueldo": "600k_1m"
+        },
+        {
+          "proceso": "Responder consultas de reservas y horarios",
+          "veces_semana": 80,
+          "min_vez": 3,
+          "sueldo": "hasta_600k"
+        }
+      ]
+    },
+    "esperado": {
+      "prioritaria": 1,
+      "notas": [
+        { "urgencia": 2, "factibilidad": 3, "rapidez": 3 },
+        { "urgencia": 2, "factibilidad": 5, "rapidez": 5 }
+      ]
+    }
+  },
+  {
+    "id": "taller-un-solo-dolor",
+    "borrador": true,
+    "form": {
+      "rubro": "Taller mecánico",
+      "tamano": "1-5",
+      "herramientas": ["papel", "WhatsApp"],
+      "urgencia": "1_3_meses",
+      "tareas": [
+        {
+          "proceso": "Cotizar repuestos llamando a tres proveedores",
+          "veces_semana": 20,
+          "min_vez": 15,
+          "sueldo": "1m_1.5m"
+        }
+      ]
+    },
+    "esperado": {
+      "prioritaria": 0,
+      "notas": [{ "urgencia": 3, "factibilidad": 3, "rapidez": 3 }]
+    }
+  },
+  {
+    "id": "tienda-bajo-impacto",
+    "borrador": true,
+    "form": {
+      "rubro": "Tienda de ropa",
+      "tamano": "1-5",
+      "herramientas": ["WhatsApp"],
+      "urgencia": "sin_fecha",
+      "tareas": [
+        {
+          "proceso": "Publicar productos nuevos en Instagram",
+          "veces_semana": 3,
+          "min_vez": 20,
+          "sueldo": "hasta_600k"
+        }
+      ]
+    },
+    "esperado": {
+      "prioritaria": 0,
+      "notas": [{ "urgencia": 1, "factibilidad": 4, "rapidez": 4 }]
+    }
+  }
+]
