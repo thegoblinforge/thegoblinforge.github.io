@@ -49,3 +49,16 @@ export interface Juicio {
   solucion: string;
   pasos_gratis: [string, string, string];
 }
+
+export interface Contacto {
+  email: string;
+  nombre?: string;
+  empresa?: string;
+}
+
+/** Everything the browser sends to POST /api/diagnostico. */
+export interface Solicitud {
+  token: string;
+  contacto: Contacto;
+  form: FormInput;
+}

@@ -1,0 +1,3 @@
+# Cloudflare dummy keys: siteverify always passes and reports example.com.
+TURNSTILE_SECRET=1x0000000000000000000000000000000AA
+TURNSTILE_HOSTNAMES=example.com
