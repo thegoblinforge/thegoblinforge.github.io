@@ -1,14 +1,16 @@
 ---
-import { STATUS, type Craft } from "../lib/craft";
+import { pageI18n } from "../i18n/page";
+import { STATUS_DOT, type Craft } from "../lib/craft";
 
 interface Props {
   status: Craft["data"]["status"];
 }
 
-const { label, dot } = STATUS[Astro.props.status];
+const { status } = Astro.props;
+const { t } = pageI18n(Astro.url);
 ---
 
 <span class="badge badge-neutral border-base-300 gap-2 whitespace-nowrap">
-  <span class:list={["status", dot]} aria-hidden="true"></span>
-  {label}
+  <span class:list={["status", STATUS_DOT[status]]} aria-hidden="true"></span>
+  {t.status[status]}
 </span>

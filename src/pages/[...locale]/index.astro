@@ -1,0 +1,115 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../../layouts/Layout.astro";
+import CraftCard from "../../components/CraftCard.astro";
+import Embers from "../../components/Embers.astro";
+import { localeStaticPaths } from "../../i18n/locale";
+import { pageI18n } from "../../i18n/page";
+import { getCrafts } from "../../lib/craft";
+import { getCraftsman } from "../../lib/craftsman";
+import heroImage from "../../assets/goblinforge-hero.png";
+
+export const getStaticPaths = localeStaticPaths;
+
+const { locale, t, href } = pageI18n(Astro.url);
+const crafts = await getCrafts(locale);
+const craftsman = await getCraftsman(locale);
+---
+
+<Layout>
+  <section class="forge-banner">
+    <Embers />
+    <div
+      class="mx-auto grid max-w-6xl items-center gap-10 px-6 py-12 md:grid-cols-[1.15fr_1fr] md:py-24"
+    >
+      <div class="space-y-6 max-md:text-center">
+        <p class="eyebrow">
+          {t.description}
+        </p>
+        <h1
+          class="text-5xl leading-[0.95] font-extrabold tracking-tight sm:text-6xl lg:text-7xl"
+        >
+          The Goblin
+          <span
+            class="from-accent via-primary to-error block bg-linear-to-r bg-clip-text pb-1 text-transparent"
+          >
+            Forge
+          </span>
+        </h1>
+        <p
+          class="text-base-content/75 max-w-xl text-lg leading-relaxed max-md:mx-auto"
+        >
+          {t.home.intro}
+        </p>
+        <div class="flex flex-wrap gap-3 max-md:justify-center">
+          <a href="#crafts" class="btn btn-primary btn-lg">
+            {t.home.seeCrafts}
+          </a>
+          <a href={href("/craftsman")} class="btn btn-outline btn-lg">
+            {t.home.meetCraftsman}
+          </a>
+        </div>
+      </div>
+      <div
+        class="relative mx-auto w-full max-w-72 max-md:order-first md:max-w-md"
+      >
+        <div
+          class="bg-primary/30 absolute inset-4 -z-1 rounded-full blur-3xl"
+          aria-hidden="true"
+        >
+        </div>
+        <Image
+          src={heroImage}
+          alt={t.home.heroAlt}
+          widths={[320, 480, 640, 900]}
+          sizes="(min-width: 768px) 28rem, 18rem"
+          format="webp"
+          quality={80}
+          loading="eager"
+          class="rounded-box border-primary/40 w-full rotate-1 border-2 shadow-2xl"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section id="crafts" class="mx-auto max-w-6xl scroll-mt-20 px-6 py-16">
+    <div class="mb-8 flex items-end justify-between gap-4">
+      <div>
+        <p class="eyebrow">{t.home.craftsEyebrow}</p>
+        <h2 class="text-4xl font-bold tracking-tight">{t.nav.crafts}</h2>
+      </div>
+      <span class="text-base-content/60 font-mono text-sm">
+        {t.craftCount(crafts.length)}
+      </span>
+    </div>
+    <div class="grid gap-6 md:grid-cols-2">
+      {crafts.map((craft) => <CraftCard craft={craft} />)}
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-6 pb-20">
+    <div class="card card-border bg-base-200 border-base-300">
+      <div
+        class="card-body items-center gap-6 text-center sm:flex-row sm:text-left"
+      >
+        <div class="avatar">
+          <div
+            class="ring-primary ring-offset-base-200 w-24 rounded-full ring-2 ring-offset-4"
+          >
+            <img src={craftsman.data.avatarUrl} alt={craftsman.data.name} />
+          </div>
+        </div>
+        <div class="flex-1">
+          <p class="eyebrow">{t.home.meetCraftsman}</p>
+          <h2 class="card-title justify-center text-2xl sm:justify-start">
+            {craftsman.data.name}
+          </h2>
+          <p class="text-base-content/75">{craftsman.data.tagline}</p>
+        </div>
+        <a href={href("/craftsman")} class="btn btn-primary btn-outline">
+          {t.home.about}
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>
