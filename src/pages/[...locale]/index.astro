@@ -76,11 +76,10 @@ const craftsman = await getCraftsman(locale);
     <div class="mb-8 flex items-end justify-between gap-4">
       <div>
         <p class="eyebrow">{t.home.craftsEyebrow}</p>
-        <h2 class="text-4xl font-bold tracking-tight">Crafts</h2>
+        <h2 class="text-4xl font-bold tracking-tight">{t.nav.crafts}</h2>
       </div>
       <span class="text-base-content/60 font-mono text-sm">
-        {crafts.length}
-        {crafts.length === 1 ? "craft" : "crafts"}
+        {t.craftCount(crafts.length)}
       </span>
     </div>
     <div class="grid gap-6 md:grid-cols-2">

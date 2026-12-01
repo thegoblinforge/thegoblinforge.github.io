@@ -14,7 +14,7 @@ The site was English only. It needs to be readable in Spanish and English. Optio
 
 - Spanish is the default and lives at the root. English lives under `/en/`. Slugs are the same in both.
 - The URL alone decides the language. The header has a switch. Nothing redirects by browser language.
-- Spanish copy is neutral Latin American and uses "tú". "The Goblin Forge", "craft" and "craftsman" stay in English.
+- Spanish copy is neutral Latin American and uses "tú". A craft is a "creación" and the craftsman is the "artesano". "The Goblin Forge" stays in English, and so do the `/crafts` and `/craftsman` URLs.
 - Interface text lives in `src/i18n/messages.ts`. The type check fails when a language lacks a message.
 - A craft is a folder with `craft.yaml` for facts and one `es` and one `en` markdown file for text. The craftsman follows the same shape with `profile.yaml`. The build fails when a language is missing.
 - Each page declares `hreflang` alternates. `x-default` points to Spanish.

@@ -9,17 +9,17 @@ interface Props {
 }
 
 const { switchPath } = Astro.props;
-const { locale, path, href } = pageI18n(Astro.url);
+const { locale, path, t, href } = pageI18n(Astro.url);
 const pathname = path.replace(/\/$/, "") || "/";
 const links = [
   {
     href: href("/"),
-    label: "Crafts",
+    label: t.nav.crafts,
     active: pathname === "/" || pathname.startsWith("/crafts/"),
   },
   {
     href: href("/craftsman"),
-    label: "Craftsman",
+    label: t.nav.craftsman,
     active: pathname.startsWith("/craftsman"),
   },
 ];

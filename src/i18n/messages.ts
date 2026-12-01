@@ -1,14 +1,17 @@
 import type { Locale } from "./locale";
 
-// Brand words (The Goblin Forge, craft, craftsman) stay English in every language.
+// "The Goblin Forge" is the brand name and stays in English in every language.
 const es = {
   languageName: "Español",
   dateTag: "es-419",
   ogLocale: "es_419",
   description:
-    "Un taller de un solo craftsman para proyectos personales de software.",
+    "Un taller de un solo artesano para proyectos personales de software.",
   skipToContent: "Saltar al contenido",
   madeBy: "hecho por",
+  nav: { crafts: "Creaciones", craftsman: "Artesano" },
+  craftCount: (count: number) =>
+    `${count} ${count === 1 ? "creación" : "creaciones"}`,
   status: {
     active: "Activo",
     wip: "En construcción",
@@ -16,31 +19,31 @@ const es = {
   },
   home: {
     intro:
-      "thegoblinforge es donde publico lo que construyo en mi tiempo libre: un producto de chatbot, un plugin para Claude Code y lo que venga después. Cada uno es un craft.",
-    seeCrafts: "Ver los crafts",
-    meetCraftsman: "Conoce al craftsman",
+      "thegoblinforge es donde publico lo que construyo en mi tiempo libre: un producto de chatbot, un plugin para Claude Code y lo que venga después. Cada una es una creación.",
+    seeCrafts: "Ver las creaciones",
+    meetCraftsman: "Conoce al artesano",
     heroAlt:
       "Un goblin herrero en pixel art martillando una hoja al rojo vivo en una forja en el bosque",
     craftsEyebrow: "Desde el yunque",
     about: "Ver perfil →",
   },
   craft: {
-    view: "Ver craft",
+    view: "Ver creación",
     visitLive: "Visitar sitio ↗",
     viewSource: "Ver código ↗",
     started: "Inicio",
     tags: "Etiquetas",
     onThisPage: "En esta página",
-    next: "Siguiente craft",
+    next: "Siguiente creación",
   },
-  craftsmanTitle: "El Craftsman",
+  craftsmanTitle: "El Artesano",
   notFound: {
     title: "Página no encontrada",
     description: "Esta página no existe.",
     heading: "Nada en este yunque",
     imageAlt:
       "Un goblin desconcertado en pixel art sostiene un mapa junto a un letrero de madera que dice 404",
-    back: "Volver a los crafts",
+    back: "Volver a las creaciones",
   },
 };
 
@@ -53,6 +56,8 @@ const en: Messages = {
   description: "A one-craftsman workshop for software side projects.",
   skipToContent: "Skip to content",
   madeBy: "made by",
+  nav: { crafts: "Crafts", craftsman: "Craftsman" },
+  craftCount: (count: number) => `${count} ${count === 1 ? "craft" : "crafts"}`,
   status: {
     active: "Active",
     wip: "Work in progress",
