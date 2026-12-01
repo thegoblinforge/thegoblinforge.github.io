@@ -1,16 +1,19 @@
 ---
-import { getEntry, render } from "astro:content";
-import Layout from "../layouts/Layout.astro";
+import { render } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import { localeStaticPaths } from "../../i18n/locale";
+import { pageI18n } from "../../i18n/page";
+import { getCraftsman } from "../../lib/craftsman";
 
-const craftsman = await getEntry("craftsman", "main");
-if (!craftsman) {
-  throw new Error("Missing src/content/craftsman/main.md");
-}
-const { Content } = await render(craftsman);
+export const getStaticPaths = localeStaticPaths;
+
+const { locale, t } = pageI18n(Astro.url);
+const craftsman = await getCraftsman(locale);
+const { Content } = await render(craftsman.page);
 const { name, tagline, avatarUrl, links } = craftsman.data;
 ---
 
-<Layout title="The Craftsman" description={tagline}>
+<Layout title={t.craftsmanTitle} description={tagline}>
   <article>
     <header class="forge-banner">
       <div
@@ -24,7 +27,7 @@ const { name, tagline, avatarUrl, links } = craftsman.data;
           </div>
         </div>
         <div class="space-y-3">
-          <p class="eyebrow">The Craftsman</p>
+          <p class="eyebrow">{t.craftsmanTitle}</p>
           <h1 class="text-4xl font-extrabold tracking-tight md:text-5xl">
             {name}
           </h1>

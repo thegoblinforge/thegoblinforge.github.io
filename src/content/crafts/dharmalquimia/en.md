@@ -1,16 +1,5 @@
 ---
-title: DharmAlquimia
 summary: "Website for a holistic wellness and self-care space: massages, yoga, Reiki, sound healing, group experiences and natural wellness products."
-liveUrl: "https://dharmalquimia.com"
-logo: "/crafts/dharmalquimia.webp"
-status: active
-tags:
-  - astro
-  - cloudflare
-  - website
-  - wellness
-startedAt: 2026-05-01
-accent: accent
 ---
 
 ## What it is

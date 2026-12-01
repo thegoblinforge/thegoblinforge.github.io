@@ -1,14 +1,19 @@
 ---
-import { getEntry } from "astro:content";
 import { Image } from "astro:assets";
-import Layout from "../layouts/Layout.astro";
-import CraftCard from "../components/CraftCard.astro";
-import Embers from "../components/Embers.astro";
-import { getCrafts } from "../lib/craft";
-import heroImage from "../assets/goblinforge-hero.png";
+import Layout from "../../layouts/Layout.astro";
+import CraftCard from "../../components/CraftCard.astro";
+import Embers from "../../components/Embers.astro";
+import { localeStaticPaths } from "../../i18n/locale";
+import { pageI18n } from "../../i18n/page";
+import { getCrafts } from "../../lib/craft";
+import { getCraftsman } from "../../lib/craftsman";
+import heroImage from "../../assets/goblinforge-hero.png";
 
-const crafts = await getCrafts();
-const craftsman = await getEntry("craftsman", "main");
+export const getStaticPaths = localeStaticPaths;
+
+const { locale, t, href } = pageI18n(Astro.url);
+const crafts = await getCrafts(locale);
+const craftsman = await getCraftsman(locale);
 ---
 
 <Layout>
@@ -19,7 +24,7 @@ const craftsman = await getEntry("craftsman", "main");
     >
       <div class="space-y-6 max-md:text-center">
         <p class="eyebrow">
-          A one-craftsman workshop for software side projects.
+          {t.description}
         </p>
         <h1
           class="text-5xl leading-[0.95] font-extrabold tracking-tight sm:text-6xl lg:text-7xl"
@@ -34,14 +39,14 @@ const craftsman = await getEntry("craftsman", "main");
         <p
           class="text-base-content/75 max-w-xl text-lg leading-relaxed max-md:mx-auto"
         >
-          thegoblinforge is where I publish what I build in my own time: a
-          chatbot product, a Claude Code plugin, and whatever comes next. Each
-          one is a craft.
+          {t.home.intro}
         </p>
         <div class="flex flex-wrap gap-3 max-md:justify-center">
-          <a href="#crafts" class="btn btn-primary btn-lg">See the crafts</a>
-          <a href="/craftsman" class="btn btn-outline btn-lg">
-            Meet the craftsman
+          <a href="#crafts" class="btn btn-primary btn-lg">
+            {t.home.seeCrafts}
+          </a>
+          <a href={href("/craftsman")} class="btn btn-outline btn-lg">
+            {t.home.meetCraftsman}
           </a>
         </div>
       </div>
@@ -55,7 +60,7 @@ const craftsman = await getEntry("craftsman", "main");
         </div>
         <Image
           src={heroImage}
-          alt="A pixel art goblin blacksmith hammering a glowing blade in a forest forge"
+          alt={t.home.heroAlt}
           widths={[320, 480, 640, 900]}
           sizes="(min-width: 768px) 28rem, 18rem"
           format="webp"
@@ -70,7 +75,7 @@ const craftsman = await getEntry("craftsman", "main");
   <section id="crafts" class="mx-auto max-w-6xl scroll-mt-20 px-6 py-16">
     <div class="mb-8 flex items-end justify-between gap-4">
       <div>
-        <p class="eyebrow">From the anvil</p>
+        <p class="eyebrow">{t.home.craftsEyebrow}</p>
         <h2 class="text-4xl font-bold tracking-tight">Crafts</h2>
       </div>
       <span class="text-base-content/60 font-mono text-sm">
@@ -83,29 +88,29 @@ const craftsman = await getEntry("craftsman", "main");
     </div>
   </section>
 
-  {
-    craftsman && (
-      <section class="mx-auto max-w-6xl px-6 pb-20">
-        <div class="card card-border bg-base-200 border-base-300">
-          <div class="card-body items-center gap-6 text-center sm:flex-row sm:text-left">
-            <div class="avatar">
-              <div class="ring-primary ring-offset-base-200 w-24 rounded-full ring-2 ring-offset-4">
-                <img src={craftsman.data.avatarUrl} alt={craftsman.data.name} />
-              </div>
-            </div>
-            <div class="flex-1">
-              <p class="eyebrow">Meet the craftsman</p>
-              <h2 class="card-title justify-center text-2xl sm:justify-start">
-                {craftsman.data.name}
-              </h2>
-              <p class="text-base-content/75">{craftsman.data.tagline}</p>
-            </div>
-            <a href="/craftsman" class="btn btn-primary btn-outline">
-              About →
-            </a>
+  <section class="mx-auto max-w-6xl px-6 pb-20">
+    <div class="card card-border bg-base-200 border-base-300">
+      <div
+        class="card-body items-center gap-6 text-center sm:flex-row sm:text-left"
+      >
+        <div class="avatar">
+          <div
+            class="ring-primary ring-offset-base-200 w-24 rounded-full ring-2 ring-offset-4"
+          >
+            <img src={craftsman.data.avatarUrl} alt={craftsman.data.name} />
           </div>
         </div>
-      </section>
-    )
-  }
+        <div class="flex-1">
+          <p class="eyebrow">{t.home.meetCraftsman}</p>
+          <h2 class="card-title justify-center text-2xl sm:justify-start">
+            {craftsman.data.name}
+          </h2>
+          <p class="text-base-content/75">{craftsman.data.tagline}</p>
+        </div>
+        <a href={href("/craftsman")} class="btn btn-primary btn-outline">
+          {t.home.about}
+        </a>
+      </div>
+    </div>
+  </section>
 </Layout>

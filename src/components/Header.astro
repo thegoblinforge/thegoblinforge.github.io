@@ -1,13 +1,24 @@
 ---
-const pathname = Astro.url.pathname.replace(/\/$/, "") || "/";
+import { LOCALES, localePath } from "../i18n/locale";
+import { MESSAGES } from "../i18n/messages";
+import { pageI18n } from "../i18n/page";
+
+interface Props {
+  /** Language-neutral path that the language switch leads to. */
+  switchPath: string;
+}
+
+const { switchPath } = Astro.props;
+const { locale, path, href } = pageI18n(Astro.url);
+const pathname = path.replace(/\/$/, "") || "/";
 const links = [
   {
-    href: "/",
+    href: href("/"),
     label: "Crafts",
     active: pathname === "/" || pathname.startsWith("/crafts/"),
   },
   {
-    href: "/craftsman",
+    href: href("/craftsman"),
     label: "Craftsman",
     active: pathname.startsWith("/craftsman"),
   },
@@ -17,8 +28,8 @@ const links = [
 <header
   class="border-base-300 bg-base-100/80 sticky top-0 z-20 border-b backdrop-blur-md"
 >
-  <div class="navbar mx-auto max-w-6xl gap-2 px-4 sm:px-6">
-    <a href="/" class="group flex flex-1 items-center gap-3">
+  <div class="navbar mx-auto max-w-6xl gap-2 px-3 sm:px-6">
+    <a href={href("/")} class="group flex flex-1 items-center gap-3">
       <img
         src="/goblin-mark.png"
         alt=""
@@ -26,7 +37,9 @@ const links = [
         height="40"
         class="rounded-field border-base-300 group-hover:border-primary border transition"
       />
-      <span class="font-pixel text-base leading-tight sm:text-xl">
+      <span
+        class="font-pixel text-base leading-tight max-[360px]:sr-only sm:text-xl"
+      >
         The Goblin <span class="text-primary">Forge</span>
       </span>
     </a>
@@ -37,7 +50,7 @@ const links = [
             href={link.href}
             aria-current={link.active ? "page" : undefined}
             class:list={[
-              "btn btn-ghost btn-sm",
+              "btn btn-ghost btn-sm max-sm:px-2",
               link.active && "btn-active text-primary",
             ]}
           >
@@ -46,5 +59,19 @@ const links = [
         ))
       }
     </nav>
+    {
+      LOCALES.filter((other) => other !== locale).map((other) => (
+        <a
+          href={localePath(other, switchPath)}
+          lang={other}
+          hreflang={other}
+          title={MESSAGES[other].languageName}
+          aria-label={`${other.toUpperCase()}, ${MESSAGES[other].languageName}`}
+          class="btn btn-outline btn-sm font-mono uppercase max-sm:px-2"
+        >
+          {other}
+        </a>
+      ))
+    }
   </div>
 </header>

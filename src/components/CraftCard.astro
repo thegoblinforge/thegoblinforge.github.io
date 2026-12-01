@@ -1,4 +1,5 @@
 ---
+import { pageI18n } from "../i18n/page";
 import { toneStyle, type Craft } from "../lib/craft";
 import CraftEmblem from "./CraftEmblem.astro";
 import StatusBadge from "./StatusBadge.astro";
@@ -8,11 +9,12 @@ interface Props {
 }
 
 const { craft } = Astro.props;
+const { t, href } = pageI18n(Astro.url);
 const { title, summary, status, tags } = craft.data;
 ---
 
 <a
-  href={`/crafts/${craft.id}`}
+  href={href(`/crafts/${craft.id}`)}
   style={toneStyle(craft)}
   class="card card-border bg-base-200 border-base-300 group overflow-hidden transition duration-200 hover:-translate-y-1 hover:border-(--tone) hover:shadow-[0_16px_48px_-20px_var(--tone)] motion-reduce:hover:translate-y-0"
 >
@@ -36,7 +38,7 @@ const { title, summary, status, tags } = craft.data;
       }
     </ul>
     <span class="eyebrow mt-2">
-      View craft
+      {t.craft.view}
       <span
         class="inline-block transition-transform group-hover:translate-x-1"
         aria-hidden="true">→</span

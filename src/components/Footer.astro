@@ -1,4 +1,7 @@
 ---
+import { pageI18n } from "../i18n/page";
+
+const { t } = pageI18n(Astro.url);
 const year = new Date().getFullYear();
 ---
 
@@ -16,7 +19,7 @@ const year = new Date().getFullYear();
         class="rounded-field"
       />
       <p class="text-base-content/70">
-        © {year} thegoblinforge, made by
+        © {year} thegoblinforge, {t.madeBy}
         <a
           href="https://github.com/donreno"
           class="link link-hover text-base-content"

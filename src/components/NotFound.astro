@@ -1,0 +1,32 @@
+---
+import { Image } from "astro:assets";
+import Layout from "../layouts/Layout.astro";
+import goblinImage from "../assets/goblin-404.png";
+import { pageI18n } from "../i18n/page";
+
+const { t, href } = pageI18n(Astro.url);
+---
+
+<Layout
+  title={t.notFound.title}
+  description={t.notFound.description}
+  translated={false}
+>
+  <div class="mx-auto max-w-3xl space-y-6 px-6 py-12 text-center">
+    <Image
+      src={goblinImage}
+      alt={t.notFound.imageAlt}
+      widths={[320, 480, 640, 900]}
+      sizes="(min-width: 640px) 28rem, calc(100vw - 3rem)"
+      format="webp"
+      quality={80}
+      loading="eager"
+      class="rounded-box border-primary/40 mx-auto w-full max-w-md border-2 shadow-2xl"
+    />
+    <h1 class="text-4xl font-extrabold tracking-tight md:text-5xl">
+      {t.notFound.heading}
+    </h1>
+    <p class="text-base-content/80 text-lg">{t.notFound.description}</p>
+    <a href={href("/")} class="btn btn-primary">{t.notFound.back}</a>
+  </div>
+</Layout>

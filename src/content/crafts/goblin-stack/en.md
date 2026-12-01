@@ -1,16 +1,5 @@
 ---
-title: goblin-stack
 summary: "A Claude Code plugin that forks pstack and cuts its process down, so a feature task loads about 16KB of skill text instead of 58KB. Built for people on capped plans."
-repoUrl: "https://github.com/thegoblinforge/goblin-stack"
-status: active
-tags:
-  - claude-code
-  - plugin
-  - ai
-  - developer-tools
-logo: "/crafts/goblin-stack.webp"
-startedAt: 2026-11-25
-accent: secondary
 highlights:
   - value: "16KB"
     label: "of skill text per feature task, down from 58KB"

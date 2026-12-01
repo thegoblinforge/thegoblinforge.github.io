@@ -1,0 +1,45 @@
+---
+summary: "Un chatbot con IA para pymes y para agencias que operan chatbots en muchos sitios de clientes. Responde con las páginas y documentos de cada sitio y deriva a una persona."
+highlights:
+  - value: "1 línea"
+    label: "de código para instalarlo en un sitio web"
+  - value: "Semanal"
+    label: "nuevo rastreo del sitio del negocio"
+  - value: "1 Worker"
+    label: "ejecuta todo en Cloudflare"
+---
+
+## Qué es
+
+Puduchat es un chatbot con IA que un negocio instala en su sitio web con una línea de código. Responde en español a los visitantes, usando lo que dicen el sitio y los documentos del propio negocio. Es para dos tipos de clientes:
+
+- Pequeñas y medianas empresas que pierden ventas cuando nadie contesta un mensaje a las 11 de la noche.
+- Agencias y freelancers que crean sitios web y quieren sumar un chatbot al sitio de cada cliente. Los planes Partner dan a una cuenta 15 o 40 chatbots, cada uno con su propia base de conocimiento.
+
+## Qué hace hoy
+
+- **Aprende del sitio.** Puduchat rastrea las páginas del negocio, lee archivos PDF, Word, de texto y Markdown, y vuelve a rastrear el sitio cada semana. Los dueños pueden agregar datos clave, como horarios o precios, que el bot debe repetir tal cual.
+- **Responde con recuperación.** Cada respuesta sale de una búsqueda híbrida sobre embeddings vectoriales y búsqueda de texto completo, seguida de un reranker.
+- **Completa formularios.** El bot encuentra los formularios del sitio. El dueño aprueba cuáles puede usar, y el visitante confirma antes de que el bot envíe uno.
+- **Deriva a una persona.** Cuando un visitante pide hablar con alguien, el bot toma sus datos de contacto y deja la solicitud en la bandeja del dueño, con un resumen diario por correo.
+- **Entrega reportes por chatbot.** El panel muestra visitas únicas, conversaciones nuevas, tasa de inicio de conversación, tasa de acción y uso de mensajes.
+- **Guía la configuración.** El dueño pega una URL, elige nombre, colores, posición de la burbuja y tono (formal o casual), prueba el bot y copia el código para insertarlo.
+
+Lo siguiente en el plan son acciones en el sitio mediante WebMCP, un plugin para WordPress y un canal telefónico.
+
+## Stack
+
+Todo corre en Cloudflare, en un solo Worker.
+
+- **App.** TanStack Start (React 19) con Tailwind CSS 4, shadcn/ui y TanStack Query, Table, Form y Charts.
+- **IA.** TanStack AI sobre Workers AI, a través de AI Gateway.
+- **Agente.** El Agents SDK de Cloudflare, con un Durable Object por conversación. El widget se comunica con él por HTTP y server-sent events.
+- **Datos.** D1 con Drizzle ORM y un índice FTS5, Vectorize para los embeddings y R2 para los documentos subidos.
+- **Rastreo.** Cloudflare Workflows y Browser Run, con embeddings `bge-m3` y el reranker `bge-reranker-base`.
+- **Widget.** Una app de React dentro de un Shadow DOM, compilada en un solo script.
+- **Autenticación y correo.** Clerk para las cuentas de los dueños, Cloudflare Email Service para el correo.
+- **Herramientas.** Bun, Biome y Playwright.
+
+## Estado
+
+La landing page está publicada con una lista de espera. El widget, la base de conocimiento, el panel y la derivación funcionan. La facturación sigue en desarrollo.
