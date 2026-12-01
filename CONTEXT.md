@@ -24,6 +24,7 @@ A piece of work produced in [[the-goblin-forge]]. The canonical noun for what ot
 
 - `app.puduchat.ai` is the first craft. `goblin-stack` (a Claude Code plugin) is the second.
 - Crafts belong to the workshop, not to the craftsman — framing is "thegoblinforge's crafts," not "Renato's projects."
+- "Craft", "craftsman" and "The Goblin Forge" are brand words. They stay in English in Spanish copy.
 
 #### Craft lifecycle
 
