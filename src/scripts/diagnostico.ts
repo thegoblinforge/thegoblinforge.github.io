@@ -25,9 +25,11 @@ const must = <T extends Element>(
 };
 
 const form = must<HTMLFormElement>("#form");
-const tareas = must<HTMLElement>("#tareas");
-const agregar = must<HTMLButtonElement>("#agregar");
-const enviar = must<HTMLButtonElement>("#enviar");
+const pasosEl = must<HTMLElement>("#pasos");
+const atras = must<HTMLButtonElement>("#atras");
+const siguiente = must<HTMLButtonElement>("#siguiente");
+const progreso = must<HTMLProgressElement>("#progreso");
+const progresoTexto = must<HTMLElement>("#progreso-texto");
 const errorEl = must<HTMLElement>("#error");
 const resultadoEl = must<HTMLElement>("#resultado");
 const plantilla = must<HTMLTemplateElement>("#tarea-tpl");
@@ -49,31 +51,90 @@ const rangoClp = (a: number, b: number) =>
 const rangoUf = (a: number, b: number) =>
   `${decimales(a)} a ${decimales(b)} UF`;
 
-// Tasks ---------------------------------------------------------------
+// Steps ---------------------------------------------------------------
+// The DOM is the state: the form never reloads, so every answer stays put
+// while the person goes back and forth.
+
+const pasos = () => [
+  ...pasosEl.querySelectorAll<HTMLElement>(":scope > [data-paso]"),
+];
+const tareas = () =>
+  pasos().filter((p) => p.querySelector("[data-campo=proceso]"));
+let actual = 0;
+
+function mostrar(indice: number) {
+  const todos = pasos();
+  actual = Math.min(Math.max(indice, 0), todos.length - 1);
+  todos.forEach((p, i) => (p.hidden = i !== actual));
+  const ultimo = actual === todos.length - 1;
+  progreso.max = todos.length;
+  progreso.value = actual + 1;
+  progresoTexto.textContent = `Paso ${actual + 1} de ${todos.length}`;
+  atras.hidden = actual === 0;
+  siguiente.textContent = ultimo ? "Calcular mi ahorro" : "Siguiente →";
+  errorEl.hidden = true;
+  todos[actual]
+    ?.querySelector<HTMLElement>(
+      "input:not([type=radio]):not([type=checkbox]), select",
+    )
+    ?.focus({ preventScroll: true });
+}
 
 function renumerar() {
-  const bloques = [...tareas.children];
-  bloques.forEach((b, i) => {
-    must("[data-titulo]", b).textContent = `Tarea ${i + 1}`;
-    must<HTMLButtonElement>("[data-quitar]", b).hidden = bloques.length === 1;
+  const ts = tareas();
+  ts.forEach((t, i) => {
+    must("[data-titulo-tarea]", t).textContent =
+      ts.length === 1
+        ? "Una tarea que se repite"
+        : `Tarea ${i + 1} de ${ts.length}`;
+    must<HTMLButtonElement>("[data-quitar]", t).hidden = i === 0;
+    must<HTMLButtonElement>("[data-agregar]", t).hidden =
+      ts.length >= MAX_TAREAS;
   });
-  agregar.hidden = bloques.length >= MAX_TAREAS;
 }
 
-function agregarTarea() {
+function nuevaTarea(despuesDe?: HTMLElement) {
   const nodo = plantilla.content.cloneNode(true) as DocumentFragment;
-  const bloque = must<HTMLElement>("section", nodo);
-  must("[data-quitar]", bloque).addEventListener("click", () => {
-    bloque.remove();
+  const paso = must<HTMLElement>("section", nodo);
+  const ancla = despuesDe ?? pasos().at(-2);
+  if (ancla) ancla.after(paso);
+  else pasosEl.prepend(paso);
+  must("[data-quitar]", paso).addEventListener("click", () => {
+    const i = pasos().indexOf(paso);
+    paso.remove();
     renumerar();
+    mostrar(i - 1);
   });
-  tareas.append(bloque);
+  must("[data-agregar]", paso).addEventListener("click", () => {
+    if (!validarPaso()) return;
+    nuevaTarea(paso);
+    mostrar(pasos().indexOf(paso) + 1);
+  });
   renumerar();
 }
-agregar.addEventListener("click", agregarTarea);
-agregarTarea();
+
+function validarPaso(): boolean {
+  const paso = pasos()[actual];
+  if (!paso) return false;
+  for (const campo of paso.querySelectorAll<
+    HTMLInputElement | HTMLSelectElement
+  >("input, select")) {
+    if (!campo.checkValidity()) {
+      campo.reportValidity();
+      return false;
+    }
+  }
+  return true;
+}
+
+atras.addEventListener("click", () => mostrar(actual - 1));
+
+// The task steps sit between "how you work" and the contact step.
+nuevaTarea(pasos()[1]);
+mostrar(0);
 
 // Turnstile -----------------------------------------------------------
+// Rendered at load, so the token is ready when the person reaches the end.
 
 let widgetId: string | undefined;
 function montarWidget() {
@@ -98,6 +159,8 @@ const campo = (bloque: Element, nombre: string) =>
   must<HTMLInputElement>(`[data-campo="${nombre}"]`, bloque);
 const valor = (nombre: string) =>
   must<HTMLInputElement | HTMLSelectElement>(`[name="${nombre}"]`, form).value;
+const marcado = (nombre: string) =>
+  must<HTMLInputElement>(`input[name="${nombre}"]:checked`, form).value;
 
 function payload(token: string) {
   const sueldo = valor("sueldo");
@@ -113,20 +176,19 @@ function payload(token: string) {
     },
     form: {
       rubro: valor("rubro").trim(),
-      tamano: valor("tamano"),
+      tamano: marcado("tamano"),
       herramientas: [
         ...form.querySelectorAll<HTMLInputElement>(
           'input[name="herramientas"]:checked',
         ),
       ].map((i) => i.value),
-      urgencia: must<HTMLInputElement>('input[name="urgencia"]:checked', form)
-        .value,
-      tareas: [...tareas.children].map((b) => ({
-        proceso: campo(b, "proceso").value.trim(),
-        veces_semana: num(campo(b, "veces_semana")),
-        min_vez: num(campo(b, "min_vez")),
-        errores_semana: num(campo(b, "errores_semana")),
-        costo_error: num(campo(b, "costo_error")),
+      urgencia: marcado("urgencia"),
+      tareas: tareas().map((t) => ({
+        proceso: campo(t, "proceso").value.trim(),
+        veces_semana: num(campo(t, "veces_semana")),
+        min_vez: num(campo(t, "min_vez")),
+        errores_semana: num(campo(t, "errores_semana")),
+        costo_error: num(campo(t, "costo_error")),
         sueldo,
       })),
     },
@@ -257,13 +319,15 @@ const MENSAJES: Record<number, string> = {
 form.addEventListener("submit", async (e) => {
   e.preventDefault();
   errorEl.hidden = true;
-  if (!form.reportValidity()) return;
+  if (!validarPaso()) return;
+  if (actual < pasos().length - 1) return mostrar(actual + 1);
+
   const token = widgetId ? window.turnstile?.getResponse(widgetId) : undefined;
   if (!token)
     return falla("Espera a que termine la verificación y vuelve a enviar.");
 
-  enviar.disabled = true;
-  enviar.classList.add("loading");
+  siguiente.disabled = true;
+  siguiente.classList.add("loading");
   try {
     const res = await fetch("/api/diagnostico", {
       method: "POST",
@@ -277,8 +341,8 @@ form.addEventListener("submit", async (e) => {
   } catch {
     falla("No pudimos conectar. Revisa tu conexión e inténtalo de nuevo.");
   } finally {
-    enviar.disabled = false;
-    enviar.classList.remove("loading");
+    siguiente.disabled = false;
+    siguiente.classList.remove("loading");
     if (widgetId) window.turnstile?.reset(widgetId); // each token works once
   }
 });
