@@ -2,6 +2,12 @@
   "name": "diagnostico",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-01",
+  "routes": [
+    {
+      "pattern": "thegoblinforge.dev/api/diagnostico*",
+      "zone_name": "thegoblinforge.dev",
+    },
+  ],
   "ai": { "binding": "AI" },
   "d1_databases": [{ "binding": "DB", "database_name": "diagnostico" }],
   "kv_namespaces": [{ "binding": "INDICADORES" }],
