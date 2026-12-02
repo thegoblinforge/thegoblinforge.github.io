@@ -1,0 +1,45 @@
+---
+// Inline and in the head, so a saved light theme applies before the first paint.
+// Dark is the default whatever the operating system prefers.
+---
+
+<script is:inline>
+  (() => {
+    const DARK = "forge";
+    const LIGHT = "forge-light";
+    const KEY = "theme";
+    const root = document.documentElement;
+
+    const saved = () => {
+      try {
+        return localStorage.getItem(KEY);
+      } catch {
+        return null;
+      }
+    };
+    const apply = (theme) => {
+      root.dataset.theme = theme;
+      for (const button of document.querySelectorAll("[data-theme-toggle]")) {
+        button.setAttribute("aria-pressed", String(theme === LIGHT));
+      }
+    };
+    const restore = () => apply(saved() === LIGHT ? LIGHT : DARK);
+
+    restore();
+    document.addEventListener("DOMContentLoaded", restore);
+    // Back and forward can revive a page painted before the last switch.
+    window.addEventListener("pageshow", (event) => {
+      if (event.persisted) restore();
+    });
+    document.addEventListener("click", (event) => {
+      if (!event.target.closest("[data-theme-toggle]")) return;
+      const next = root.dataset.theme === LIGHT ? DARK : LIGHT;
+      apply(next);
+      try {
+        localStorage.setItem(KEY, next);
+      } catch {
+        // Storage is blocked, so the choice lasts for this page only.
+      }
+    });
+  })();
+</script>

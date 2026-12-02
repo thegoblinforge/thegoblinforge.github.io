@@ -27,7 +27,10 @@ export default defineConfig({
   base: "/",
   integrations: [mdx(), localized404],
   markdown: {
-    shikiConfig: { theme: "vitesse-dark" },
+    shikiConfig: {
+      themes: { dark: "vitesse-dark", light: "github-light-high-contrast" },
+      defaultColor: "dark",
+    },
   },
   vite: {
     plugins: [tailwindcss()],
