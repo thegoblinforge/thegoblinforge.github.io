@@ -30,6 +30,14 @@ export interface Resultado {
   cta_url: string;
 }
 
+/** What leaves the Worker. The free steps stay in D1 for the booked call. */
+export type ResultadoPublico = Omit<Resultado, "pasos_gratis">;
+
+export function publico(r: Resultado): ResultadoPublico {
+  const { pasos_gratis: _reservado, ...resto } = r;
+  return resto;
+}
+
 const mismoNombre = (a: string, b: string) =>
   a.trim().toLowerCase() === b.trim().toLowerCase();
 

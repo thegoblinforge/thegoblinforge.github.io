@@ -1,8 +1,8 @@
 import { describe, expect, test } from "bun:test";
 import { correoHtml, correoTexto, fmtClp } from "../src/correo";
-import type { Resultado } from "../src/resultado";
+import type { ResultadoPublico } from "../src/resultado";
 
-const r: Resultado = {
+const r: ResultadoPublico = {
   uf: 41_000,
   prioritaria: { nombre: "Cobranza <b>manual</b>", motivo: "Pesa más." },
   tareas: [],
@@ -16,7 +16,6 @@ const r: Resultado = {
   },
   solucion: "Un recordatorio automático.",
   solucion_para: null,
-  pasos_gratis: ["uno", "dos", "tres"],
   cta_url: "https://agenda.example/?a=1&b=2",
 };
 
@@ -34,9 +33,8 @@ describe("correo", () => {
   });
 
   test("sin solución personalizada omite esas secciones", () => {
-    const texto = correoTexto({ ...r, solucion: null, pasos_gratis: null });
+    const texto = correoTexto({ ...r, solucion: null });
     expect(texto).not.toContain("QUÉ HARÍAMOS");
-    expect(texto).not.toContain("SI QUIERES PARTIR GRATIS");
     expect(texto).toContain("Diagnóstico Express");
     expect(texto).toContain("estimación automática");
   });
