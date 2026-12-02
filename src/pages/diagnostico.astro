@@ -1,0 +1,342 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Embers from "../components/Embers.astro";
+
+// Spanish only in v1 (PRD section 2), so it has no /en counterpart.
+// Cloudflare's dummy key keeps builds green when the variable is missing. The
+// Worker rejects its tokens with the real secret, so the form fails closed.
+const DUMMY_SITEKEY = "1x00000000000000000000AA";
+const sitekey = import.meta.env.PUBLIC_TURNSTILE_SITEKEY || DUMMY_SITEKEY;
+if (sitekey === DUMMY_SITEKEY && import.meta.env.PROD)
+  console.warn(
+    "PUBLIC_TURNSTILE_SITEKEY no está definida: el formulario no enviará.",
+  );
+
+const sueldos = [
+  ["hasta_600k", "Hasta $600.000"],
+  ["600k_1m", "$600.000 a $1.000.000"],
+  ["1m_1.5m", "$1.000.000 a $1.500.000"],
+  ["1.5m_2.5m", "$1.500.000 a $2.500.000"],
+  ["mas_2.5m", "Más de $2.500.000"],
+] as const;
+const tamanos = [
+  ["1-5", "1 a 5"],
+  ["6-15", "6 a 15"],
+  ["16-30", "16 a 30"],
+  ["30+", "Más de 30"],
+] as const;
+const herramientas = [
+  "WhatsApp",
+  "Excel/Sheets",
+  "Correo",
+  "Sistema propio",
+  "Papel",
+  "Otro",
+];
+const urgencias = [
+  ["este_mes", "Sí, este mes"],
+  ["1_3_meses", "Sí, en 1 a 3 meses"],
+  ["sin_fecha", "No, sin apuro"],
+] as const;
+---
+
+<Layout
+  title="¿Cuánto podrías ahorrar?"
+  description="Cuéntanos qué tareas repetitivas te quitan tiempo y calcula en 3 minutos cuánto te cuestan y cuánto podrías ahorrar."
+  translated={false}
+>
+  <section class="forge-banner">
+    <Embers />
+    <div class="mx-auto max-w-3xl space-y-2 px-6 py-4 text-center sm:py-6">
+      <p class="eyebrow max-sm:hidden">Autodiagnóstico gratis</p>
+      <h1 class="text-2xl font-extrabold tracking-tight sm:text-4xl">
+        ¿Cuánto podrías ahorrar?
+      </h1>
+      <p class="text-base-content/75 mx-auto max-w-xl max-sm:hidden">
+        Cuéntanos qué tareas repetitivas te quitan tiempo. En unos 3 minutos
+        calculamos cuánto te cuestan hoy y cuánto podrías ahorrar.
+      </p>
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-xl px-4 py-6 sm:px-6 sm:py-10">
+    <form id="form" novalidate data-sitekey={sitekey}>
+      <div class="card card-border bg-base-200 border-base-300">
+        <div class="card-body gap-4 p-5 sm:p-8">
+          <div class="space-y-1">
+            <p id="progreso-texto" class="text-base-content/60 text-sm"></p>
+            <progress
+              id="progreso"
+              class="progress progress-primary w-full"
+              value="1"
+              max="4"
+              aria-hidden="true"></progress>
+          </div>
+
+          <div id="pasos">
+            <section data-paso class="space-y-4" data-titulo="Tu negocio">
+              <h2 class="card-title">Tu negocio</h2>
+              <label class="fieldset min-w-0 grid-cols-[minmax(0,1fr)]">
+                <span class="fieldset-legend whitespace-normal">
+                  ¿A qué se dedica?
+                </span>
+                <input
+                  name="rubro"
+                  class="input w-full min-w-0"
+                  required
+                  maxlength="200"
+                  placeholder="Distribuidora de alimentos"
+                  autocomplete="off"
+                />
+              </label>
+              <div class="fieldset">
+                <span class="fieldset-legend whitespace-normal">
+                  ¿Cuántas personas trabajan?
+                </span>
+                <div class="flex flex-wrap gap-2">
+                  {
+                    tamanos.map(([valor, texto]) => (
+                      <input
+                        type="radio"
+                        name="tamano"
+                        value={valor}
+                        class="btn btn-sm"
+                        aria-label={texto}
+                        required
+                      />
+                    ))
+                  }
+                </div>
+              </div>
+              <label class="fieldset min-w-0 grid-cols-[minmax(0,1fr)]">
+                <span class="fieldset-legend whitespace-normal">
+                  ¿Cuánto gana aproximadamente quien hace estas tareas?
+                </span>
+                <select name="sueldo" class="select w-full min-w-0" required>
+                  <option value="" disabled selected>Elige un rango</option>
+                  {
+                    sueldos.map(([valor, texto]) => (
+                      <option value={valor}>{texto}</option>
+                    ))
+                  }
+                </select>
+                <span class="label h-auto whitespace-normal">
+                  Sueldo bruto mensual, solo para calcular el costo de su
+                  tiempo.
+                </span>
+              </label>
+            </section>
+
+            <section data-paso class="space-y-4" hidden>
+              <h2 class="card-title">Cómo trabajan hoy</h2>
+              <div class="fieldset">
+                <span class="fieldset-legend whitespace-normal">
+                  ¿Qué herramientas usan? (puedes marcar varias)
+                </span>
+                <div class="flex flex-wrap gap-2">
+                  {
+                    herramientas.map((h) => (
+                      <input
+                        type="checkbox"
+                        name="herramientas"
+                        value={h}
+                        class="btn btn-sm"
+                        aria-label={h}
+                      />
+                    ))
+                  }
+                </div>
+              </div>
+              <div class="fieldset">
+                <span class="fieldset-legend whitespace-normal">
+                  ¿Hay algo que te apure a resolver esto?
+                </span>
+                <div class="flex flex-wrap gap-2">
+                  {
+                    urgencias.map(([valor, texto]) => (
+                      <input
+                        type="radio"
+                        name="urgencia"
+                        value={valor}
+                        class="btn btn-sm"
+                        aria-label={texto}
+                        required
+                      />
+                    ))
+                  }
+                </div>
+                <span class="label h-auto whitespace-normal">
+                  Por ejemplo una temporada alta, una auditoría o un cambio de
+                  sistema.
+                </span>
+              </div>
+            </section>
+
+            <section data-paso class="space-y-4" hidden>
+              <h2 class="card-title">¿A dónde enviamos el resultado?</h2>
+              <label class="fieldset min-w-0 grid-cols-[minmax(0,1fr)]">
+                <span class="fieldset-legend whitespace-normal">Correo</span>
+                <input
+                  name="email"
+                  type="email"
+                  class="input w-full min-w-0"
+                  required
+                  maxlength="254"
+                  autocomplete="email"
+                />
+              </label>
+              <details class="text-sm">
+                <summary class="link">
+                  Agregar nombre y empresa (opcional)
+                </summary>
+                <div class="grid gap-3 pt-3 sm:grid-cols-2">
+                  <input
+                    name="nombre"
+                    class="input w-full min-w-0"
+                    maxlength="100"
+                    autocomplete="given-name"
+                    placeholder="Nombre"
+                    aria-label="Nombre"
+                  />
+                  <input
+                    name="empresa"
+                    class="input w-full min-w-0"
+                    maxlength="100"
+                    autocomplete="organization"
+                    placeholder="Empresa"
+                    aria-label="Empresa"
+                  />
+                </div>
+              </details>
+              <label class="flex items-start gap-3">
+                <input
+                  type="checkbox"
+                  name="consentimiento"
+                  class="checkbox checkbox-sm mt-1"
+                  required
+                />
+                <span class="text-xs">
+                  Acepto que The Goblin Forge guarde mis respuestas, mi correo y
+                  el resultado para enviarme este diagnóstico y contactarme si
+                  corresponde. Puedo pedir que los borren escribiendo a
+                  diagnostico@thegoblinforge.dev.
+                </span>
+              </label>
+              <div id="turnstile"></div>
+            </section>
+          </div>
+
+          <p id="error" class="text-error text-sm" role="alert" hidden></p>
+          <div class="flex items-center justify-between gap-3 pt-2">
+            <button type="button" id="atras" class="btn btn-ghost" hidden>
+              ← Atrás
+            </button>
+            <button
+              type="submit"
+              id="siguiente"
+              class="btn btn-primary ml-auto"
+            >
+              Siguiente →
+            </button>
+          </div>
+        </div>
+      </div>
+    </form>
+
+    <section id="resultado" class="space-y-6" hidden aria-live="polite">
+    </section>
+  </div>
+
+  <template id="tarea-tpl">
+    <section data-paso class="space-y-4" hidden>
+      <div class="flex items-center justify-between gap-2">
+        <h2 class="card-title" data-titulo-tarea></h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-quitar>
+          Quitar tarea
+        </button>
+      </div>
+      <label class="fieldset min-w-0 grid-cols-[minmax(0,1fr)]">
+        <span class="fieldset-legend whitespace-normal">
+          Describe una tarea que se repite y te quita tiempo
+        </span>
+        <input
+          data-campo="proceso"
+          class="input w-full min-w-0"
+          required
+          maxlength="300"
+          placeholder="Pasar los pedidos de WhatsApp a Excel"
+          autocomplete="off"
+        />
+      </label>
+      <div class="grid grid-cols-2 gap-3">
+        <label class="fieldset min-w-0 grid-cols-[minmax(0,1fr)]">
+          <span class="fieldset-legend whitespace-normal">
+            Veces por semana
+          </span>
+          <input
+            data-campo="veces_semana"
+            type="number"
+            min="1"
+            max="1000"
+            step="any"
+            class="input w-full min-w-0"
+            required
+            inputmode="decimal"
+          />
+        </label>
+        <label class="fieldset min-w-0 grid-cols-[minmax(0,1fr)]">
+          <span class="fieldset-legend whitespace-normal">Minutos cada vez</span
+          >
+          <input
+            data-campo="min_vez"
+            type="number"
+            min="1"
+            max="600"
+            step="any"
+            class="input w-full min-w-0"
+            required
+            inputmode="decimal"
+          />
+        </label>
+      </div>
+      <details class="text-sm">
+        <summary class="link"
+          >¿Se equivoca o falla? Cuéntanos (opcional)</summary
+        >
+        <div class="grid grid-cols-2 gap-3 pt-3">
+          <label class="flex flex-col gap-1">
+            Errores por semana
+            <input
+              data-campo="errores_semana"
+              type="number"
+              min="0"
+              max="1000"
+              step="any"
+              class="input w-full min-w-0"
+              inputmode="decimal"
+            />
+          </label>
+          <label class="flex flex-col gap-1">
+            Costo de cada error, en $
+            <input
+              data-campo="costo_error"
+              type="number"
+              min="0"
+              max="1000000000"
+              step="any"
+              class="input w-full min-w-0"
+              inputmode="numeric"
+            />
+          </label>
+        </div>
+      </details>
+      <button type="button" class="btn btn-outline btn-sm" data-agregar>
+        + Agregar otra tarea
+      </button>
+    </section>
+  </template>
+</Layout>
+
+<script>
+  import "../scripts/diagnostico";
+</script>

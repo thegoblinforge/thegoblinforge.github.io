@@ -26,6 +26,12 @@ const es = {
       "Un goblin herrero en pixel art martillando una hoja al rojo vivo en una forja en el bosque",
     craftsEyebrow: "Desde el yunque",
     about: "Ver perfil →",
+    savings: {
+      eyebrow: "Autodiagnóstico gratis",
+      title: "¿Cuánto podrías ahorrar?",
+      body: "Cuéntanos qué tareas repetitivas te quitan tiempo y calcula en 3 minutos cuánto te cuestan y cuánto podrías ahorrar.",
+      cta: "Calcular mi ahorro",
+    },
   },
   craft: {
     view: "Ver creación",
@@ -72,6 +78,12 @@ const en: Messages = {
       "A pixel art goblin blacksmith hammering a glowing blade in a forest forge",
     craftsEyebrow: "From the anvil",
     about: "About →",
+    savings: {
+      eyebrow: "Free self-check, in Spanish",
+      title: "How much could you save?",
+      body: "A three-minute form for small businesses in Chile: describe your repetitive tasks and see what they cost and how much you could save. The form is in Spanish.",
+      cta: "Open the form",
+    },
   },
   craft: {
     view: "View craft",

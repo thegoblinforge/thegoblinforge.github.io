@@ -4,7 +4,7 @@ Date: 2026-12-01
 
 ## Status
 
-Proposed. Prototype phase of the PRD "Autodiagnóstico de ahorro para pymes".
+Accepted. Prototype phase of the PRD "Autodiagnóstico de ahorro para pymes".
 
 ## Context
 
@@ -27,6 +27,6 @@ Choices the PRD left open, all in code and easy to change:
 
 ## Consequences
 
-- The route has no Turnstile, rate limit, D1 or email yet. It must not be exposed publicly until Turnstile (PRD 8.1) sits in front of it.
+- Turnstile, rate limits, D1, KV and email arrived in [ADR 6](0006-diagnostico-v1.md).
 - Two packages to install and deploy. Pages build settings are untouched.
 - The golden cases in `eval/golden.json` are drafts. They need Renato's review and the two cases from the skill before the model choice is final.

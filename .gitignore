@@ -29,3 +29,7 @@ pnpm-debug.log*
 !.vscode/launch.json
 !.vscode/settings.json
 .idea/
+
+# Worker local secrets and state
+.dev.vars
+.wrangler/

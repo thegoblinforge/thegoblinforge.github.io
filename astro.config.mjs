@@ -31,5 +31,7 @@ export default defineConfig({
   },
   vite: {
     plugins: [tailwindcss()],
+    // `wrangler dev` in workers/diagnostico serves the API on 8787.
+    server: { proxy: { "/api": "http://localhost:8787" } },
   },
 });
