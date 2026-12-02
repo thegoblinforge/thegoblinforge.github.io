@@ -156,11 +156,18 @@ describe("accepted request", () => {
     expect(fila.email).toBe("ana@ejemplo.cl");
     expect(fila.correo_estado).toBe("enviado");
     expect(fila.tokens_in).toBe(900);
-    expect(JSON.parse(fila.resultado)).toEqual(r);
+    // The free steps are for the booked call: stored, never sent out.
+    expect(JSON.parse(fila.resultado)).toEqual({
+      ...r,
+      pasos_gratis: ["a", "b", "c"],
+    });
+    expect(r.pasos_gratis).toBeUndefined();
 
     expect(espias.correos).toHaveLength(1);
     expect(espias.correos[0]).toMatchObject({ to: "ana@ejemplo.cl" });
     expect(String(espias.correos[0]!.text)).toContain("Pedidos por WhatsApp");
+    for (const parte of ["text", "html"])
+      expect(String(espias.correos[0]![parte])).not.toMatch(/gratis/i);
   });
 
   test("si el correo falla, el resultado sigue y el lead queda marcado", async () => {

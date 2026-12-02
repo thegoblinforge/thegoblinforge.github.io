@@ -3,8 +3,8 @@ import { evaluar } from "./evaluate";
 import type { AiRunner } from "./evaluate";
 import { valorUf } from "./indicadores";
 import { guardarLead, marcarCorreo } from "./leads";
-import { aResultado } from "./resultado";
-import type { Resultado } from "./resultado";
+import { aResultado, publico } from "./resultado";
+import type { ResultadoPublico } from "./resultado";
 import { parseSolicitud, tokenDe } from "./solicitud";
 import { verificarTurnstile } from "./turnstile";
 import type { Contacto } from "./types";
@@ -41,7 +41,7 @@ function aiRunner(env: Env): AiRunner {
 async function enviarCorreo(
   env: Env,
   contacto: Contacto,
-  resultado: Resultado,
+  resultado: ResultadoPublico,
   leadId: number,
 ) {
   try {
@@ -115,12 +115,12 @@ export async function atender(
       ev,
       modelo: env.MODEL,
     });
-    ctx.waitUntil(enviarCorreo(env, contacto, resultado, leadId));
+    ctx.waitUntil(enviarCorreo(env, contacto, publico(resultado), leadId));
   } catch (e) {
     // The person still gets the result on screen even if the lead is lost.
     console.error("lead", e);
   }
-  return json(resultado);
+  return json(publico(resultado));
 }
 
 export default {

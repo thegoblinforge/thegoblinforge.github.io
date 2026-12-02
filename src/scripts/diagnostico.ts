@@ -1,4 +1,4 @@
-import type { Resultado } from "../../workers/diagnostico/src/resultado";
+import type { ResultadoPublico as Resultado } from "../../workers/diagnostico/src/resultado";
 
 const MAX_TAREAS = 3;
 const ACCION = "diagnostico";
@@ -231,7 +231,7 @@ function mostrarResultado(r: Resultado) {
 
   const stats = el(
     "div",
-    "stats stats-vertical sm:stats-horizontal bg-base-100 w-full",
+    "stats stats-vertical bg-base-100 w-full overflow-visible",
   );
   for (const [titulo, valorTxt, desc] of [
     ["Tiempo al mes", horas(t.horas_mes), "en tareas repetitivas"],
@@ -245,7 +245,7 @@ function mostrarResultado(r: Resultado) {
     const s = el("div", "stat");
     s.append(
       el("div", "stat-title", titulo),
-      el("div", "stat-value text-2xl", valorTxt),
+      el("div", "stat-value text-2xl whitespace-normal", valorTxt),
       el("div", "stat-desc", desc),
     );
     stats.append(s);
@@ -265,28 +265,23 @@ function mostrarResultado(r: Resultado) {
     hijos.push(el("p", "", r.solucion));
     partes.push(seccion("Qué haríamos", ...hijos));
   }
-  if (r.pasos_gratis) {
-    const lista = el("ol", "list-decimal space-y-1 pl-5");
-    for (const p of r.pasos_gratis) lista.append(el("li", "", p));
-    partes.push(seccion("Si quieres partir gratis", lista));
-  }
 
   const cta = seccion(
     "Siguiente paso",
     el(
       "p",
-      "",
-      "Agenda tu Diagnóstico Express de 30 minutos por 2 UF. Se abona al proyecto si seguimos.",
+      "text-base-content/75 text-sm",
+      "Son 30 minutos y cuesta 2 UF. Se abona al proyecto si seguimos.",
     ),
   );
   const boton = el(
     "a",
-    "btn btn-primary btn-lg",
+    "btn btn-primary self-start",
     "Agendar Diagnóstico Express",
   );
   boton.href = r.cta_url;
   boton.rel = "noopener";
-  cta.firstElementChild?.append(boton);
+  cta.firstElementChild?.insertBefore(boton, cta.firstElementChild.lastChild);
   partes.push(cta);
 
   partes.push(
@@ -328,6 +323,7 @@ form.addEventListener("submit", async (e) => {
 
   siguiente.disabled = true;
   siguiente.classList.add("loading");
+  siguiente.textContent = "Analizando… puede tardar unos minutos";
   try {
     const res = await fetch("/api/diagnostico", {
       method: "POST",
@@ -343,6 +339,7 @@ form.addEventListener("submit", async (e) => {
   } finally {
     siguiente.disabled = false;
     siguiente.classList.remove("loading");
+    siguiente.textContent = "Calcular mi ahorro";
     if (widgetId) window.turnstile?.reset(widgetId); // each token works once
   }
 });

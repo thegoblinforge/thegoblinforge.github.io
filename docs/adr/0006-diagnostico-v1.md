@@ -18,6 +18,7 @@ The prototype of ADR 5 had no abuse protection, storage or email. The PRD asks f
 - The browser and the Worker share one origin: the Worker takes the route `thegoblinforge.dev/api/diagnostico*` and Pages serves the rest. No CORS. In dev, Astro proxies `/api` to `wrangler dev` on 8787.
 - D1 table `leads` holds the answers, the result, the model, token counts and the email status. Email is the key to erase a person on request: `DELETE FROM leads WHERE email = ?`. The consent text on the form names that address.
 - The UF comes from findic and is cached in KV for 6 hours.
+- The three free steps (`pasos_gratis`) are stored in the `resultado` column of `leads` for the booked call, but the response and the email leave them out (`publico()` in `resultado.ts`). They are what the Diagnóstico Express sells.
 - Email goes out through the `send_email` binding from `MAIL_FROM` after the response, with `waitUntil`. A failed send does not fail the request; the lead keeps `correo_estado = 'fallido'`.
 - The result carries the savings as a range. The solution text is the model's. When the model wrote it about a different task than the one the code ranked first, the page says which task it is about (`solucion_para`).
 - The booking button points to `CTA_URL`, a plain Worker variable, because the booking tool is not chosen (PRD 14).
