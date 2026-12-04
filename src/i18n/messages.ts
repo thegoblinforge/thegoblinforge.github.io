@@ -9,6 +9,7 @@ const es = {
     "Un taller de un solo artesano para proyectos personales de software.",
   skipToContent: "Saltar al contenido",
   madeBy: "hecho por",
+  lightTheme: "Tema claro",
   nav: { crafts: "Creaciones", craftsman: "Artesano" },
   craftCount: (count: number) =>
     `${count} ${count === 1 ? "creación" : "creaciones"}`,
@@ -62,6 +63,7 @@ const en: Messages = {
   description: "A one-craftsman workshop for software side projects.",
   skipToContent: "Skip to content",
   madeBy: "made by",
+  lightTheme: "Light theme",
   nav: { crafts: "Crafts", craftsman: "Craftsman" },
   craftCount: (count: number) => `${count} ${count === 1 ? "craft" : "crafts"}`,
   status: {

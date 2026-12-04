@@ -42,6 +42,45 @@
   --noise: 1;
 }
 
+/* Same forge by daylight. Tones double as text colors, so they sit much darker here. */
+@plugin "daisyui/theme" {
+  name: "forge-light";
+  default: false;
+  color-scheme: light;
+
+  --color-base-100: oklch(96.5% 0.03 78);
+  --color-base-200: oklch(92.5% 0.048 75);
+  --color-base-300: oklch(84% 0.072 68);
+  --color-base-content: oklch(18% 0.045 48);
+  --color-primary: oklch(52% 0.165 42);
+  --color-primary-content: oklch(98% 0.02 78);
+  --color-secondary: oklch(48% 0.115 122);
+  --color-secondary-content: oklch(98% 0.015 128);
+  --color-accent: oklch(50.5% 0.115 65);
+  --color-accent-content: oklch(98% 0.022 78);
+  --color-neutral: oklch(88.5% 0.056 72);
+  --color-neutral-content: oklch(28% 0.045 48);
+  --color-info: oklch(50% 0.11 240);
+  --color-info-content: oklch(98% 0.01 230);
+  --color-success: oklch(52% 0.14 148);
+  --color-success-content: oklch(98% 0.015 145);
+  --color-warning: oklch(70% 0.15 70);
+  --color-warning-content: oklch(21% 0.05 70);
+  --color-error: oklch(52% 0.2 27);
+  --color-error-content: oklch(98% 0.01 27);
+
+  --radius-selector: 0.25rem;
+  --radius-field: 0.25rem;
+  --radius-box: 0.75rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 1;
+}
+
+@custom-variant theme-light (&:where([data-theme="forge-light"] *));
+
 @theme {
   --font-sans:
     "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
@@ -190,4 +229,9 @@ html {
   border-radius: var(--radius-box);
   /* Shiki writes its background inline. */
   background-color: var(--color-base-200) !important;
+}
+
+/* Shiki writes the dark colors inline and carries the light ones in variables. */
+[data-theme="forge-light"] .astro-code span {
+  color: var(--shiki-light) !important;
 }

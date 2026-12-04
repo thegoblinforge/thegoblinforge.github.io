@@ -142,6 +142,8 @@ function montarWidget() {
   widgetId = window.turnstile.render(must("#turnstile"), {
     sitekey: form.dataset.sitekey,
     action: ACCION,
+    // Its own "auto" follows the operating system, not the site's switch.
+    theme: getComputedStyle(document.documentElement).colorScheme,
   });
 }
 window.onTurnstileListo = montarWidget;
