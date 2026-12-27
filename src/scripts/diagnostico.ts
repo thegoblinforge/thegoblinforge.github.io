@@ -302,6 +302,15 @@ function mostrarResultado(r: Resultado) {
 
 // Submit --------------------------------------------------------------
 
+// While the AI works, the form gives way to a large notice.
+function procesando(activo: boolean) {
+  const aviso = must<HTMLElement>("#procesando");
+  aviso.hidden = !activo;
+  pasosEl.hidden = activo;
+  must<HTMLElement>("#navegacion").hidden = activo;
+  if (activo) aviso.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
 function falla(mensaje: string) {
   errorEl.textContent = mensaje;
   errorEl.hidden = false;
@@ -323,9 +332,8 @@ form.addEventListener("submit", async (e) => {
   if (!token)
     return falla("Espera a que termine la verificación y vuelve a enviar.");
 
-  siguiente.disabled = true;
-  siguiente.classList.add("loading");
-  siguiente.textContent = "Analizando… puede tardar unos minutos";
+  siguiente.disabled = true; // no double submit
+  procesando(true);
   try {
     const res = await fetch("/api/diagnostico", {
       method: "POST",
@@ -340,8 +348,7 @@ form.addEventListener("submit", async (e) => {
     falla("No pudimos conectar. Revisa tu conexión e inténtalo de nuevo.");
   } finally {
     siguiente.disabled = false;
-    siguiente.classList.remove("loading");
-    siguiente.textContent = "Calcular mi ahorro";
+    procesando(false);
     if (widgetId) window.turnstile?.reset(widgetId); // each token works once
   }
 });
