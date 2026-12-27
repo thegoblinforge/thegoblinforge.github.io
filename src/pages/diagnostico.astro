@@ -42,7 +42,7 @@ const urgencias = [
 
 <Layout
   title="¿Cuánto podrías ahorrar?"
-  description="Cuéntanos qué tareas repetitivas te quitan tiempo y calcula en 3 minutos cuánto te cuestan y cuánto podrías ahorrar."
+  description="Cuéntanos qué tareas administrativas repetitivas te quitan tiempo y calcula en 3 minutos cuánto te cuestan y cuánto podrías ahorrar."
   translated={false}
 >
   <section class="forge-banner">
@@ -53,8 +53,9 @@ const urgencias = [
         ¿Cuánto podrías ahorrar?
       </h1>
       <p class="text-base-content/75 mx-auto max-w-xl max-sm:hidden">
-        Cuéntanos qué tareas repetitivas te quitan tiempo. En unos 3 minutos
-        calculamos cuánto te cuestan hoy y cuánto podrías ahorrar.
+        Cuéntanos qué tareas administrativas repetitivas te quitan tiempo. En
+        unos 3 minutos calculamos cuánto te cuestan hoy y cuánto podrías
+        ahorrar.
       </p>
     </div>
   </section>
@@ -72,6 +73,10 @@ const urgencias = [
               max="4"
               aria-hidden="true"></progress>
           </div>
+
+          <p class="font-semibold">
+            Evaluamos solo trabajos y tareas administrativas.
+          </p>
 
           <div id="pasos">
             <section data-paso class="space-y-4" data-titulo="Tu negocio">
@@ -110,7 +115,8 @@ const urgencias = [
               </div>
               <label class="fieldset min-w-0 grid-cols-[minmax(0,1fr)]">
                 <span class="fieldset-legend whitespace-normal">
-                  ¿Cuánto gana aproximadamente quien hace estas tareas?
+                  ¿Cuánto gana aproximadamente quien hace estas tareas
+                  administrativas?
                 </span>
                 <select name="sueldo" class="select w-full min-w-0" required>
                   <option value="" disabled selected>Elige un rango</option>
@@ -223,14 +229,34 @@ const urgencias = [
                 </span>
               </label>
               <div id="turnstile"></div>
-              <p class="text-base-content/75 text-xs" id="aviso-ia">
+              <p class="alert alert-info text-lg font-bold" id="aviso-ia">
                 Una IA analizará tus respuestas: puede tardar unos minutos.
               </p>
             </section>
           </div>
 
+          <div
+            id="procesando"
+            class="flex flex-col items-center gap-4 py-8 text-center"
+            role="status"
+            hidden
+          >
+            <span
+              class="loading loading-spinner loading-xl text-primary"
+              aria-hidden="true"></span>
+            <p class="text-2xl font-extrabold sm:text-3xl">
+              Una IA está procesando tu información
+            </p>
+            <p class="text-xl font-semibold">
+              Puede tardar unos minutos. No cierres esta página.
+            </p>
+          </div>
+
           <p id="error" class="text-error text-sm" role="alert" hidden></p>
-          <div class="flex items-center justify-between gap-3 pt-2">
+          <div
+            id="navegacion"
+            class="flex items-center justify-between gap-3 pt-2"
+          >
             <button type="button" id="atras" class="btn btn-ghost" hidden>
               ← Atrás
             </button>
@@ -260,7 +286,7 @@ const urgencias = [
       </div>
       <label class="fieldset min-w-0 grid-cols-[minmax(0,1fr)]">
         <span class="fieldset-legend whitespace-normal">
-          Describe una tarea que se repite y te quita tiempo
+          Describe una tarea administrativa que se repite y te quita tiempo
         </span>
         <input
           data-campo="proceso"
@@ -343,3 +369,13 @@ const urgencias = [
 <script>
   import "../scripts/diagnostico";
 </script>
+
+<style>
+  /* Text 10% larger. Turnstile keeps its size so it still fits on phones. */
+  #form {
+    zoom: 1.1;
+  }
+  #form :global(#turnstile) {
+    zoom: calc(1 / 1.1);
+  }
+</style>
