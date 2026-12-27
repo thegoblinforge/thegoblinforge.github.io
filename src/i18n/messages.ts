@@ -29,8 +29,8 @@ const es = {
     about: "Ver perfil →",
     savings: {
       eyebrow: "Autodiagnóstico gratis",
-      title: "¿Cuánto podrías ahorrar?",
-      body: "Cuéntanos qué tareas repetitivas te quitan tiempo y calcula en 3 minutos cuánto te cuestan y cuánto podrías ahorrar.",
+      title: "Te ayudamos a ahorrar tiempo y dinero",
+      body: "Cuéntanos qué tareas repetitivas te quitan tiempo y descubre en 3 minutos cuánto te cuestan y cómo reducir ese gasto.",
       cta: "Calcular mi ahorro",
     },
   },
